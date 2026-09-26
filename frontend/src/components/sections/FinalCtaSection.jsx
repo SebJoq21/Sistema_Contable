@@ -1,0 +1,30 @@
+import { Link } from 'react-router-dom'
+import { MessageCircle } from 'lucide-react'
+import { FINAL_CTA, PHONE, WHATSAPP_URL } from '../../data/content.js'
+
+export default function FinalCtaSection() {
+  return (
+    <section className="bg-[#132339]">
+      <div className="mx-auto max-w-[1280px] px-4 py-16 text-center text-white">
+        <h2 className="font-serif text-3xl md:text-4xl">{FINAL_CTA.title}</h2>
+        <p className="mx-auto mt-3 max-w-xl text-slate-300">{FINAL_CTA.description}</p>
+        <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white hover:bg-[#1eb85a]"
+          >
+            <MessageCircle size={18} /> Escríbenos al {PHONE}
+          </a>
+          <Link
+            to="/contacto"
+            className="rounded-full border border-white/70 px-6 py-3 text-sm font-semibold text-white hover:bg-white hover:text-[#132339]"
+          >
+            Enviar una consulta →
+          </Link>
+        </div>
+      </div>
+    </section>
+  )
+}
