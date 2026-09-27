@@ -5,13 +5,14 @@ export const PHONE = '933 125 560'
 export const PHONE_INTL = '51933125560'
 export const WHATSAPP_URL = 'https://wa.me/51933125560'
 
-// Mensajes WhatsApp por defecto (es_PE). Pendiente texto exacto del usuario (informe §8.6).
+// Mensajes WhatsApp (es_PE). Genérico y costos confirmados por el usuario
+// probando el sitio real; instalacion usa el texto de costos por defecto.
 export const WA_MESSAGES = {
-  generic: 'Hola, quisiera más información sobre los servicios de ASESORIA.',
+  generic: 'Hola, quisiera información sobre sus servicios de asesoría.',
   costos:
     'Hola, quisiera consultar costos e instalación del Sistema de Utilitarios SUNAT.',
   instalacion:
-    'Hola, quisiera solicitar la instalación del Sistema de Utilitarios SUNAT.',
+    'Hola, quisiera consultar costos e instalación del Sistema de Utilitarios SUNAT.',
 }
 
 export const NAV_LINKS = [
@@ -270,6 +271,84 @@ export const UTIL_REQUIREMENTS = {
     'La información se organiza por empresa y periodo en tu equipo. Las descargas dependen de la disponibilidad de SUNAT.',
   ],
   cta: 'Solicitar instalación por WhatsApp',
+}
+
+// Página /nosotros (§9 del informe). Foto stock temporal.
+export const ABOUT_HERO = {
+  label: 'NOSOTROS',
+  title: 'Un equipo contable que acompaña, no solo declara',
+  description:
+    'Somos un estudio de profesionales contables comprometidos con el cumplimiento normativo y el crecimiento de nuestros clientes en todo el Perú.',
+  // TODO: reemplazar por foto real de reunión del sitio original
+  image:
+    'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=60',
+}
+
+export const ABOUT_HISTORY = {
+  label: 'NUESTRA HISTORIA',
+  title: 'Más de 25 años ordenando la contabilidad de empresas peruanas',
+  // TODO: reemplazar por foto real de reunión/tablet del sitio original
+  image:
+    'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=60',
+  paragraphs: [
+    'Con más de 25 años de experiencia en el ámbito contable, tributario y laboral en el Perú, ASESORIA acompaña a empresas y contadores que necesitan algo más que un contador que firme declaraciones: necesitan entender sus números, anticiparse a los vencimientos y tomar decisiones con información confiable.',
+    'Desde entonces atendemos a empresas de servicios, comercio, construcción y emprendimientos en crecimiento, así como a colegas contadores que delegan en nosotros la parte más técnica o más repetitiva de su carga de trabajo.',
+    'Ese contacto permanente con la operación real es lo que nos llevó a desarrollar el Sistema de Utilitarios SUNAT: la mejor asesoría también consiste en devolverle horas al equipo.',
+  ],
+  checklist: [
+    'Un asesor responsable asignado a cada empresa',
+    'Calendario de vencimientos comunicado con anticipación',
+    'Informes claros, sin tecnicismos innecesarios',
+    'Tecnología propia para las tareas repetitivas',
+  ],
+}
+
+export const ABOUT_MISSION = {
+  title: 'Misión, visión y valores',
+  subtitle:
+    'Principios simples que explican por qué nuestros clientes se quedan año tras año.',
+  big: [
+    {
+      title: 'Misión',
+      icon: 'target',
+      description:
+        'Brindar asesoría contable, tributaria y laboral confiable y oportuna, que permita a nuestros clientes cumplir con la normativa vigente y concentrarse en hacer crecer su negocio.',
+    },
+    {
+      title: 'Visión',
+      icon: 'eye',
+      description:
+        'Ser el estudio de referencia en el Perú para empresas y contadores que buscan cumplimiento impecable y procesos contables automatizados, con presencia a nivel nacional.',
+    },
+  ],
+  values: [
+    {
+      title: 'Compromiso',
+      description:
+        'Asumimos los plazos de tu empresa como propios y respondemos por cada entrega.',
+    },
+    {
+      title: 'Confidencialidad',
+      description:
+        'Reserva absoluta sobre la información contable, tributaria y laboral que administramos.',
+    },
+    {
+      title: 'Actualización permanente',
+      description:
+        'Formación continua del equipo frente a cada cambio normativo.',
+    },
+    {
+      title: 'Cercanía',
+      description:
+        'Trato directo, sin intermediarios y en un lenguaje que se entiende.',
+    },
+  ],
+}
+
+export const ABOUT_CTA = {
+  title: 'Trabajemos juntos',
+  description:
+    'Agenda una conversación inicial con nuestro equipo y revisemos el estado contable, tributario y laboral de tu empresa.',
 }
 
 export const FOOTER = {

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { MessageCircle } from 'lucide-react'
-import { FINAL_CTA, PHONE, WHATSAPP_URL } from '../../data/content.js'
+import { FINAL_CTA, PHONE, WA_MESSAGES } from '../../data/content.js'
+import { buildWhatsAppUrl } from '../../utils/whatsapp.js'
 
 export default function FinalCtaSection({ title = FINAL_CTA.title, description = FINAL_CTA.description }) {
   return (
@@ -10,7 +11,7 @@ export default function FinalCtaSection({ title = FINAL_CTA.title, description =
         <p className="mx-auto mt-3 max-w-xl text-slate-300">{description}</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <a
-            href={WHATSAPP_URL}
+            href={buildWhatsAppUrl(WA_MESSAGES.generic)}
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white hover:bg-[#1eb85a]"

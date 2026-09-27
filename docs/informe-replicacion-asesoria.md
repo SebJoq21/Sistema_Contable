@@ -110,7 +110,7 @@ src/
 ├── components/ui/Button.jsx (variantes: primary | brick | outline-dark | outline-light | whatsapp), SectionLabel.jsx, Badge.jsx, IconCard.jsx
 ├── components/ui (páginas internas)/CalloutBox.jsx, FeatureListItem.jsx, ServicesGrid.jsx, NumberedFeatureCard.jsx, SoftwareMockupCard.jsx, InlinePdfLink.jsx
 ├── components/sections/Hero.jsx, StatsBar.jsx, ServicesSection.jsx, SunatSystemSection.jsx, WhyChooseUsSection.jsx, ProcessSection.jsx, FinalCtaSection.jsx
-├── components/sections (páginas internas)/ServicesHero.jsx, ServicesIntroSection.jsx, WorkModesSection.jsx, UtilHero.jsx, UtilManageSection.jsx, UtilFeaturesSection.jsx, UtilRequirementsSection.jsx
+├── components/sections (páginas internas)/ServicesHero.jsx, ServicesIntroSection.jsx, WorkModesSection.jsx, UtilHero.jsx, UtilManageSection.jsx, UtilFeaturesSection.jsx, UtilRequirementsSection.jsx, AboutHero.jsx, AboutHistorySection.jsx, AboutMissionSection.jsx
 ├── utils/whatsapp.js  # buildWhatsAppUrl(message) + openWhatsApp(message), teléfono 51933125560
 ├── pages/Home.jsx, Services.jsx, UtilitariosSunat.jsx, About.jsx, Blog.jsx, Contact.jsx
 ├── data/content.js
@@ -202,7 +202,51 @@ src/components/ui/
 ├── SoftwareMockupCard.jsx    # carátula estática con borde naranja
 └── InlinePdfLink.jsx         # link subrayado que abre PDF en pestaña nueva
 ```
-`Button.jsx` suma variante `brick`. Helper `src/utils/whatsapp.js` centraliza `buildWhatsAppUrl`/`openWhatsApp` (tel `51933125560`). Mensajes por defecto en `content.js` (`WA_MESSAGES`), pendientes de texto exacto del usuario.
+`Button.jsx` suma variante `brick`. Helper `src/utils/whatsapp.js` centraliza `buildWhatsAppUrl`/`openWhatsApp` (tel `51933125560`). Mensajes en `content.js` (`WA_MESSAGES`): genérico e instalación-costos confirmados por el usuario probando el sitio real; instalación-WhatsApp usa el texto de costos por defecto hasta confirmación (ver tabla §8.6 del informe completo del usuario).
+
+## 9. Página: `/nosotros`
+
+> Header y footer idénticos a §4 y §5.8, solo cambia el link activo a **"Nosotros"**.
+
+### 9.1 Hero de la página
+- Fondo azul marino oscuro + foto stock reunión desenfocada a la derecha con overlay (mismo patrón que heros internos).
+- Label naranja: **"NOSOTROS"**. H1 serif blanco: "Un equipo contable que acompaña, no solo declara".
+- Párrafo gris claro: "Somos un estudio de profesionales contables comprometidos con el cumplimiento normativo y el crecimiento de nuestros clientes en todo el Perú."
+- Separador naranja corto.
+
+### 9.2 Sección "Nuestra historia"
+- Fondo blanco, 2 columnas: imagen stock reunión/tablet izquierda (rounded) + texto derecha.
+- Label **"NUESTRA HISTORIA"**, H2 "Más de 25 años ordenando la contabilidad de empresas peruanas", 3 párrafos (25 años/experiencia, sectores + colegas contadores, origen del Sistema SUNAT).
+- Grid checklist 2×2 con `ChecklistGrid` (check naranja + texto, sin card): asesor asignado, calendario anticipado, informes claros, tecnología propia.
+
+### 9.3 Sección "Misión, visión y valores"
+- Fondo gris claro. H2 centrado "Misión, visión y valores" + subtítulo "Principios simples que explican por qué nuestros clientes se quedan año tras año."
+- Fila superior: 2 cards grandes `IconCard` light círculo durazno (`Target`/`Eye`): Misión y Visión.
+- Fila inferior: 4 cards pequeñas `IconCard` dark con `Diamond` repetido intencionalmente: Compromiso, Confidencialidad, Actualización permanente, Cercanía.
+
+### 9.4 Sección "Cómo trabajamos"
+- Mismo `ProcessSection` del Home reutilizado, sin cambios.
+
+### 9.5 CTA final "Trabajemos juntos"
+- Mismo `FinalCtaSection` con props `ABOUT_CTA` (H2 "Trabajemos juntos" + párrafo agenda inicial). WhatsApp con mensaje genérico confirmado.
+
+### 9.6 Footer
+- Idéntico a §5.8.
+
+### 9.7 Componentes nuevos
+```
+src/components/ui/
+└── ChecklistGrid.jsx     # grid 2 col con check + texto (sin card), usado en 9.2
+```
+Misión/Visión y valores reutilizan `IconCard` tal cual (solo cambia el grid). `ProcessSection` y `FinalCtaSection` confirmados como compartidos Home/Servicios/Utilitarios/Nosotros.
+
+## 10. Contenido pendiente de confirmar
+
+Inicio, Servicios, Utilitarios y Nosotros documentados. Falta: Blog, Contacto (campos form), logo HD, fotos reales, manual PDF real, mensaje WhatsApp de "Solicitar instalación" (usa texto de costos por defecto).
+
+## 11. Recomendación de siguiente paso
+
+Con capturas de **Blog** y **Contacto** + PDF del manual se completa el sitio. Mientras tanto alcanza para **Inicio, Servicios, Utilitarios SUNAT y Nosotros** en React + Vite.
 
 ### 8.7 Pendiente para esta página
 - Manual PDF real del usuario → reemplazar placeholder en `public/docs/`.
