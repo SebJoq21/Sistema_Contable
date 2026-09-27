@@ -29,9 +29,13 @@ export default function SunatSystemSection() {
         </div>
         <div className="relative">
           <div className="absolute -right-3 -top-3 h-full w-full rounded-2xl border-2 border-[#E15B32]" aria-hidden="true" />
-          <div className="relative flex h-72 items-center justify-center rounded-2xl bg-[#F6F7F9] text-sm text-[#5B6B7D]">
-            {/* TODO: reemplazar por foto real workspace/laptop del sitio original */}
-            Imagen workspace / laptop (placeholder)
+          <div className="relative h-72 overflow-hidden rounded-2xl">
+            <img
+              src="/sistema-utilitario-SUNAT.png"
+              alt="Sistema de Utilitarios SUNAT — vista del sistema"
+              className="h-full w-full object-cover"
+              loading="lazy"
+            />
           </div>
         </div>
       </div>
