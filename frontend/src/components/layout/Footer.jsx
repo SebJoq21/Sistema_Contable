@@ -1,17 +1,15 @@
 import { Link } from 'react-router-dom'
 import { AtSign, Clock, Globe, MapPin, MessageCircle } from 'lucide-react'
 import { FOOTER, NAV_LINKS, PHONE, WHATSAPP_URL } from '../../data/content.js'
+import Logo from '../ui/Logo.jsx'
 
 export default function Footer() {
   return (
     <footer className="bg-[#0F1C2E] text-slate-300">
       <div className="mx-auto grid max-w-[1280px] gap-10 px-4 py-14 md:grid-cols-4">
         <div>
-          <div className="inline-block rounded-xl bg-white px-4 py-3">
-            <p className="font-serif text-lg font-bold text-[#152238]">ASESORIA</p>
-            <p className="text-[9px] font-semibold tracking-[0.14em] text-[#5B6B7D]">
-              CONTABLE · TRIBUTARIA · LABORAL
-            </p>
+          <div className="inline-block rounded-xl bg-white px-5 py-4">
+            <Logo variant="full" />
           </div>
           <p className="mt-4 text-sm leading-relaxed">{FOOTER.description}</p>
         </div>
