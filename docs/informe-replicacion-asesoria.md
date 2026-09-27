@@ -110,7 +110,9 @@ src/
 ├── components/ui/Button.jsx (variantes: primary | brick | outline-dark | outline-light | whatsapp), SectionLabel.jsx, Badge.jsx, IconCard.jsx
 ├── components/ui (páginas internas)/CalloutBox.jsx, FeatureListItem.jsx, ServicesGrid.jsx, NumberedFeatureCard.jsx, SoftwareMockupCard.jsx, InlinePdfLink.jsx
 ├── components/sections/Hero.jsx, StatsBar.jsx, ServicesSection.jsx, SunatSystemSection.jsx, WhyChooseUsSection.jsx, ProcessSection.jsx, FinalCtaSection.jsx
-├── components/sections (páginas internas)/ServicesHero.jsx, ServicesIntroSection.jsx, WorkModesSection.jsx, UtilHero.jsx, UtilManageSection.jsx, UtilFeaturesSection.jsx, UtilRequirementsSection.jsx, AboutHero.jsx, AboutHistorySection.jsx, AboutMissionSection.jsx
+├── components/sections (páginas internas)/ServicesHero.jsx, ServicesIntroSection.jsx, WorkModesSection.jsx, UtilHero.jsx, UtilManageSection.jsx, UtilFeaturesSection.jsx, UtilRequirementsSection.jsx, AboutHero.jsx, AboutHistorySection.jsx, AboutMissionSection.jsx, BlogHero.jsx, BlogGridSection.jsx
+├── components/blog/BlogPostCard.jsx
+├── pages/BlogPost.jsx (stub temporal del detalle /blog/:slug)
 ├── utils/whatsapp.js  # buildWhatsAppUrl(message) + openWhatsApp(message), teléfono 51933125560
 ├── pages/Home.jsx, Services.jsx, UtilitariosSunat.jsx, About.jsx, Blog.jsx, Contact.jsx
 ├── data/content.js
@@ -240,23 +242,47 @@ src/components/ui/
 ```
 Misión/Visión y valores reutilizan `IconCard` tal cual (solo cambia el grid). `ProcessSection` y `FinalCtaSection` confirmados como compartidos Home/Servicios/Utilitarios/Nosotros.
 
-## 10. Contenido pendiente de confirmar
+## 10. Página: `/blog` (listado)
 
-Inicio, Servicios, Utilitarios y Nosotros documentados. Falta: Blog, Contacto (campos form), logo HD, fotos reales, manual PDF real, mensaje WhatsApp de "Solicitar instalación" (usa texto de costos por defecto).
+> Header y footer idénticos a §4 y §5.8, link activo **"Blog"**. El detalle `/blog/:slug` queda fuera de alcance por ahora (stub temporal).
 
-## 11. Recomendación de siguiente paso
+### 10.1 Hero
+- Fondo navy + foto stock escritorio desenfocada derecha con overlay. Label **"BLOG"**, H1 "Actualidad contable, tributaria y laboral", párrafo SUNAT/planillas/SIRE para empresas peruanas, separador naranja.
 
-Con capturas de **Blog** y **Contacto** + PDF del manual se completa el sitio. Mientras tanto alcanza para **Inicio, Servicios, Utilitarios SUNAT y Nosotros** en React + Vite.
+### 10.2 Grid de artículos
+- Fondo blanco, sin label ni H2. Grid 3 col desktop (1 mobile) con 4 artículos (3+1, dejando 2 huecos).
+- Card: imagen arriba (3 con watermark logo ASESORIA esquina sup. derecha; la #1 documento oficial sin watermark), fecha con calendario naranja uppercase, tag pill durazno opcional (solo #1 "TRIBUTARIA"), título serif 2-3 líneas, extracto gris, link naranja "Leer artículo →" a `/blog/:slug`.
 
-### 8.7 Pendiente para esta página
-- Manual PDF real del usuario → reemplazar placeholder en `public/docs/`.
-- Mockup/imagen software en alta resolución si existe; si no, la tarjeta HTML/CSS + stock actual es suficiente.
-- Textos exactos de mensajes WhatsApp por botón.
+### 10.3 Artículos (reciente → antiguo)
+1. 30/08/2026 · TRIBUTARIA · "SUNAT amplía el plazo del SIRE: no habrá multas hasta febrero de 2027" (Res. 000041-2026-SUNAT/700000, RVIE/RCE hasta 28/02/2027).
+2. 28/08/2026 · sin tag · "Planilla electrónica: errores frecuentes que generan multas SUNAFIL".
+3. 24/08/2026 · sin tag · "SIRE: qué cambia para tu empresa y cómo prepararte".
+4. 18/08/2026 · sin tag · "Cronograma de obligaciones tributarias: cómo no perder una fecha".
+Ver textos exactos en `src/data/blogPosts.js`.
 
-## 9. Contenido pendiente de confirmar
+### 10.4 CTA final
+- Mismo `FinalCtaSection` con `BLOG_CTA`: H2 "¿Tienes una duda concreta sobre tu empresa?" + "Los artículos orientan, pero cada empresa es distinta. Escríbenos y revisamos tu caso puntual." WhatsApp genérico confirmado.
 
-Inicio, Servicios y Utilitarios documentados. Falta: Nosotros, Blog, Contacto (campos form), logo HD, fotos reales, manual PDF real, mensajes WhatsApp exactos.
+### 10.5 Footer
+- Idéntico a §5.8.
 
-## 10. Recomendación de siguiente paso
+### 10.6 Datos
+- `src/data/blogPosts.js`: array con slug, dateDisplay, tag|null, title, excerpt, image (stock remoto temporal + TODO), watermark bool.
 
-Con capturas restantes (Nosotros, Blog, Contacto) + PDF del manual se completa al 100%. Mientras tanto alcanza para **Inicio, Servicios y Utilitarios SUNAT** en React + Vite.
+### 10.7 Componentes nuevos
+```
+src/components/
+├── ui/Tag.jsx            # pill durazno/naranja opcional
+└── blog/BlogPostCard.jsx # imagen + watermark + fecha + tag + título + extracto + link
+```
+
+### 10.8 Pendiente
+- Imágenes reales de los 4 artículos, detalle `/blog/:slug`, confirmar si hay más de 4 o paginación.
+
+## 11. Contenido pendiente de confirmar
+
+Inicio, Servicios, Utilitarios, Nosotros y Blog (listado) documentados. Falta: detalle Blog, Contacto (campos form), logo HD, fotos reales, manual PDF real, mensaje WhatsApp de "Solicitar instalación".
+
+## 12. Recomendación de siguiente paso
+
+Con capturas de **Contacto** (+ detalle de artículos) se completa el sitio. Mientras tanto alcanza para **Inicio, Servicios, Utilitarios SUNAT, Nosotros y Blog** en React + Vite.

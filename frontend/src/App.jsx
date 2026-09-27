@@ -7,6 +7,7 @@ import Services from './pages/Services.jsx'
 import UtilitariosSunat from './pages/UtilitariosSunat.jsx'
 import About from './pages/About.jsx'
 import Blog from './pages/Blog.jsx'
+import BlogPost from './pages/BlogPost.jsx'
 import Contact from './pages/Contact.jsx'
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
           <Route path="/utilitarios-sunat" element={<UtilitariosSunat />} />
           <Route path="/nosotros" element={<About />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/contacto" element={<Contact />} />
         </Routes>
       </main>

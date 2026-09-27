@@ -351,6 +351,12 @@ export const ABOUT_CTA = {
     'Agenda una conversación inicial con nuestro equipo y revisemos el estado contable, tributario y laboral de tu empresa.',
 }
 
+export const BLOG_CTA = {
+  title: '¿Tienes una duda concreta sobre tu empresa?',
+  description:
+    'Los artículos orientan, pero cada empresa es distinta. Escríbenos y revisamos tu caso puntual.',
+}
+
 export const FOOTER = {
   description:
     'Estudio de asesoría empresarial en el Perú. Acompañamos a empresas y contadores en el cumplimiento contable, tributario y laboral, y en la automatización de sus procesos con el Sistema de Utilitarios SUNAT.',
