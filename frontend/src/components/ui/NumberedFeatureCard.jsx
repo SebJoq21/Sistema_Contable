@@ -7,7 +7,7 @@ export default function NumberedFeatureCard({ number, title, description, highli
           : 'border border-[#E7E9EC] bg-white'
       }`}
     >
-      <span className="font-serif text-4xl font-bold text-[#E15B32]">{number}</span>
+      <span className="font-serif text-2xl font-bold text-[#E15B32]">{number}</span>
       <h3 className="mt-2 font-serif text-xl text-[#152238]">{title}</h3>
       <p className="mt-2 text-sm leading-relaxed text-[#5B6B7D]">{description}</p>
     </article>

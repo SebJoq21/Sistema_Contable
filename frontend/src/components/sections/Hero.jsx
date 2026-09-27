@@ -6,7 +6,7 @@ import { HERO } from '../../data/content.js'
 export default function Hero() {
   return (
     <PageHero
-      backgroundImage="/hero-bg.png"
+      backgroundImage="/Inicio/hero-bg.png"
       eyebrow={<Badge>{HERO.badge}</Badge>}
       title={HERO.title}
       subtitle={HERO.description}

@@ -31,7 +31,7 @@ export default function SunatSystemSection() {
           <div className="absolute -right-3 -top-3 h-full w-full rounded-2xl border-2 border-[#E15B32]" aria-hidden="true" />
           <div className="relative h-72 overflow-hidden rounded-2xl">
             <img
-              src="/sistema-utilitario-SUNAT.png"
+              src="/Inicio/sistema-utilitario-SUNAT.png"
               alt="Sistema de Utilitarios SUNAT — vista del sistema"
               className="h-full w-full object-cover"
               loading="lazy"
