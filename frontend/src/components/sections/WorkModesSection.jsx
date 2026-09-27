@@ -14,11 +14,12 @@ export default function WorkModesSection() {
   return (
     <section className="bg-[#F6F7F9]">
       <div className="mx-auto grid max-w-[1280px] items-center gap-10 px-4 py-16 md:grid-cols-2">
-        <div>
+        <div className="relative">
+          <div className="absolute -bottom-3 -left-3 h-full w-full rounded-[20px] border border-[#E15B32]" aria-hidden="true" />
           <img
             src={WORK_MODES.image}
-            alt="Manos escribiendo en laptop con documento contable"
-            className="h-80 w-full rounded-2xl object-cover"
+            alt={WORK_MODES.imageAlt}
+            className="relative h-80 w-full rounded-[20px] object-cover shadow-[0_20px_45px_rgba(21,34,56,0.12)]"
             loading="lazy"
           />
         </div>

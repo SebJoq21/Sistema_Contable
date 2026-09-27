@@ -145,9 +145,7 @@ export const SERVICES_HERO = {
   title: 'Servicios de asesoría contable, tributaria y laboral',
   description:
     'Tres líneas de trabajo que cubren el cumplimiento contable, tributario y laboral de tu empresa en el Perú, con entregables claros y plazos definidos.',
-  // TODO: reemplazar por foto real calculadora/documentos del sitio original
-  image:
-    'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=60',
+  image: '/hero-bg-servicios.png',
 }
 
 export const SERVICES_INTRO = {
@@ -165,9 +163,8 @@ export const SCOPE_CALLOUT = {
 export const WORK_MODES = {
   label: 'MODALIDADES DE TRABAJO',
   title: 'Nos adaptamos al tamaño y al momento de tu empresa',
-  // TODO: reemplazar por foto real laptop/factura del sitio original
-  image:
-    'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=60',
+  image: '/seccion-servicios.png',
+  imageAlt: 'Persona trabajando en laptop con factura contable',
   cta: 'Solicitar una propuesta',
   items: [
     {
