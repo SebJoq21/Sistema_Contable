@@ -107,17 +107,112 @@ Fondo blanco, 3 bloques: `+25` naranja "Años de experiencia" / pin "Cobertura a
 ```
 src/
 ├── components/layout/Header.jsx, Footer.jsx, WhatsAppFloatButton.jsx
-├── components/ui/Button.jsx, SectionLabel.jsx, Badge.jsx, IconCard.jsx
+├── components/ui/Button.jsx (variantes: primary | brick | outline-dark | outline-light | whatsapp), SectionLabel.jsx, Badge.jsx, IconCard.jsx
+├── components/ui (páginas internas)/CalloutBox.jsx, FeatureListItem.jsx, ServicesGrid.jsx, NumberedFeatureCard.jsx, SoftwareMockupCard.jsx, InlinePdfLink.jsx
 ├── components/sections/Hero.jsx, StatsBar.jsx, ServicesSection.jsx, SunatSystemSection.jsx, WhyChooseUsSection.jsx, ProcessSection.jsx, FinalCtaSection.jsx
+├── components/sections (páginas internas)/ServicesHero.jsx, ServicesIntroSection.jsx, WorkModesSection.jsx, UtilHero.jsx, UtilManageSection.jsx, UtilFeaturesSection.jsx, UtilRequirementsSection.jsx
+├── utils/whatsapp.js  # buildWhatsAppUrl(message) + openWhatsApp(message), teléfono 51933125560
 ├── pages/Home.jsx, Services.jsx, UtilitariosSunat.jsx, About.jsx, Blog.jsx, Contact.jsx
 ├── data/content.js
 ├── App.jsx, main.jsx
 ```
 
-## 7. Pendiente (no visible en capturas Inicio)
+## 7. Página: `/servicios`
 
-Servicios detalle, Utilitarios SUNAT (capturas software), Nosotros, Blog, Contacto (campos form), logo HD, fotos reales (hero/workspace — usar stock similar si no se recuperan).
+> Header y footer idénticos a §4 y §5.8, solo cambia el link activo a **"Servicios"**.
 
-## 8. Siguiente paso
+### 7.1 Hero de la página
+- Fondo azul marino oscuro + foto stock calculadora/documentos derecha con overlay oscuro.
+- Label naranja: **"SERVICIOS"**. H1 serif blanco: "Servicios de asesoría contable, tributaria y laboral".
+- Párrafo gris claro: "Tres líneas de trabajo que cubren el cumplimiento contable, tributario y laboral de tu empresa en el Perú, con entregables claros y plazos definidos."
+- Separador naranja corto ~40px.
 
-Con capturas de las otras 5 páginas se amplía este informe. Mientras tanto es suficiente para construir el Inicio completo.
+### 7.2 Sección "Llevamos tu contabilidad..."
+- Fondo blanco. H2 serif sin label: "Llevamos tu contabilidad y te asesoramos en materia contable, tributaria y laboral."
+- Párrafo: "Selecciona el servicio que necesitas y solicita una propuesta: el formulario llega con tu elección ya marcada."
+- **3 cards idénticas en contenido a §5.3** — mismo componente `ServicesGrid`/`IconCard` desde `data/content.js`, no duplicar. Links simples a `/contacto` (sin query param, por decisión 2026-09-27).
+
+### 7.3 Callout "Nuestro alcance"
+- Caja fondo durazno pálido `#FDEEE8`, borde sutil, rounded, padding generoso.
+- Título serif: "Nuestro alcance". Texto: "Nos especializamos exclusivamente en asesoría contable, tributaria y laboral. Si necesitas apoyo en alguna de estas áreas, escríbenos y conversamos."
+
+### 7.4 Sección "Modalidades de trabajo"
+- Fondo gris claro, 2 columnas: imagen stock laptop/factura izquierda (rounded, mismo tratamiento que SUNAT Home) + contenido derecha.
+- Label: **"MODALIDADES DE TRABAJO"**. H2: "Nos adaptamos al tamaño y al momento de tu empresa".
+- 3 ítems con `FeatureListItem` (cuadrado blanco + icono naranja):
+  1. **Contabilidad completa** (documento) — "Asumimos la contabilidad de tu empresa mes a mes: registro, declaraciones, planillas y estados financieros."
+  2. **Apoyo especializado** (`%`) — "Tu equipo lleva la operación diaria y nosotros intervenimos en lo técnico: fiscalizaciones, cierres y planeamiento."
+  3. **Puesta al día** (portapapeles check) — "Regularizamos periodos atrasados, ordenamos libros y dejamos tu empresa lista para operar sin contingencias."
+- Botón naranja: **"Solicitar una propuesta →"** a `/contacto`.
+
+### 7.5 CTA final "¿No sabes qué servicio necesitas?"
+- Mismo componente `FinalCtaSection` parametrizado con `title`/`description` props.
+- H2: "¿No sabes qué servicio necesitas?". Párrafo: "Cuéntanos cómo funciona hoy tu empresa y te decimos exactamente qué corresponde, sin costo por el diagnóstico inicial."
+- Botones: verde WhatsApp + outline blanco (idénticos).
+
+### 7.6 Footer
+- Idéntico a §5.8.
+
+### 7.7 Componentes nuevos
+```
+src/components/ui/
+├── CalloutBox.jsx      # caja "Nuestro alcance"
+├── FeatureListItem.jsx # icono cuadrado + título + descripción
+└── ServicesGrid.jsx    # grid 3 IconCard reutilizado Home/Servicios
+```
+
+## 8. Página: `/utilitarios-sunat`
+
+> Header y footer idénticos a §4 y §5.8, solo cambia el link activo a **"Utilitarios SUNAT"**.
+
+### 8.1 Hero de la página
+- Fondo azul marino oscuro + textura/imagen tenue oscurecida a la derecha.
+- Label naranja: **"SOFTWARE MULTIEMPRESA PARA WINDOWS"**. H1 serif blanco: "Sistema de Utilitarios SUNAT".
+- Párrafo gris claro: "Consultas, descargas y liquidación proyectada para trabajar con las empresas de tu cartera desde una sola aplicación."
+- Separador naranja corto (mismo que hero Servicios).
+
+### 8.2 Sección "Toda tu gestión de consultas..."
+- Fondo blanco, 2 columnas (texto izq / mockup der).
+- Columna texto: label **"ASESORIA · Versión 1.38"**, H2 "Toda tu gestión de consultas, organizada por empresa y periodo", párrafo Excel/PDF por empresa-módulo, botón ladrillo **`brick` `#C1481F`** "Consultar costos e instalación" (abre WhatsApp con mensaje predefinido, no navegación interna), link subrayado "Abrir manual completo (PDF)" (`target="_blank"`, archivo en `public/docs/manual-utilitarios-sunat.pdf`).
+- Columna imagen: `SoftwareMockupCard` con borde naranja fino, logo ASESORIA, "SISTEMA DE UTILITARIOS SUNAT" y lista mayúsculas con `•` (SIRE RVIE/RCE • ENVIO SIRE en construcción • 621 • LIQUIDACION • CONSULTAS • BUZON SOL • RxH • DETRACCIONES). Carátula estática, no funcional. Imagen stock temporal por decisión 2026-09-27.
+
+### 8.3 Sección "Funciones del sistema"
+- Fondo gris claro. H2 sin label: "Funciones del sistema".
+- Grid 8 cards numeradas `01`–`08` (2 col desktop, 1 mobile) con `NumberedFeatureCard`:
+  1. Consulta SIRE · RVIE y RCE — propuestas, reemplazados, ventas/compras Excel, conceptos/ítems, validez.
+  2. Comprobantes PDF, XML y CDR — propuesta + puntuales (hasta 10 por vez).
+  3. Declaraciones 621 — constancias/detalle casillas PDF por rango + liquidación Excel.
+  4. Liquidación proyectada — hojas 621, usa saldos mes anterior descargado; requiere revisión contador.
+  5. Buzón SOL — mensajes, documentos/constancias, listado Excel.
+  6. Recibos por honorarios — recibidos, Excel + PDF oficiales; XML opcional.
+  7. Pagos de detracciones — constancias PDF + Excel por emisor/adquiriente; consulta depósitos, no paga.
+  8. Envío SIRE · en construcción final — `variant="highlight"` fondo `#FDF6E3` + borde naranja; no anunciar como terminado.
+
+### 8.4 Sección "Qué necesitas para empezar"
+- Fondo blanco. H2 "Qué necesitas para empezar". Párrafos: (1) Windows 10/11, internet, Edge/Chrome, Excel/compatible, RUC+usuario+Clave SOL por empresa, licencia por computadora. (2) Organización por empresa/periodo en equipo; descargas según disponibilidad SUNAT.
+- Botón ladrillo "Solicitar instalación por WhatsApp" (WhatsApp con mensaje predefinido).
+
+### 8.5 Footer
+- Idéntico a §5.8.
+
+### 8.6 Componentes / helper nuevos
+```
+src/components/ui/
+├── NumberedFeatureCard.jsx   # número 01-08 + título + descripción; variant default|highlight
+├── SoftwareMockupCard.jsx    # carátula estática con borde naranja
+└── InlinePdfLink.jsx         # link subrayado que abre PDF en pestaña nueva
+```
+`Button.jsx` suma variante `brick`. Helper `src/utils/whatsapp.js` centraliza `buildWhatsAppUrl`/`openWhatsApp` (tel `51933125560`). Mensajes por defecto en `content.js` (`WA_MESSAGES`), pendientes de texto exacto del usuario.
+
+### 8.7 Pendiente para esta página
+- Manual PDF real del usuario → reemplazar placeholder en `public/docs/`.
+- Mockup/imagen software en alta resolución si existe; si no, la tarjeta HTML/CSS + stock actual es suficiente.
+- Textos exactos de mensajes WhatsApp por botón.
+
+## 9. Contenido pendiente de confirmar
+
+Inicio, Servicios y Utilitarios documentados. Falta: Nosotros, Blog, Contacto (campos form), logo HD, fotos reales, manual PDF real, mensajes WhatsApp exactos.
+
+## 10. Recomendación de siguiente paso
+
+Con capturas restantes (Nosotros, Blog, Contacto) + PDF del manual se completa al 100%. Mientras tanto alcanza para **Inicio, Servicios y Utilitarios SUNAT** en React + Vite.

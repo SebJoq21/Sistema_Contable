@@ -1,5 +1,15 @@
-import Stub from './Stub.jsx'
+import UtilHero from '../components/sections/UtilHero.jsx'
+import UtilManageSection from '../components/sections/UtilManageSection.jsx'
+import UtilFeaturesSection from '../components/sections/UtilFeaturesSection.jsx'
+import UtilRequirementsSection from '../components/sections/UtilRequirementsSection.jsx'
 
 export default function UtilitariosSunat() {
-  return <Stub label="NUESTRO SISTEMA PROPIO" title="Sistema de Utilitarios SUNAT" />
+  return (
+    <>
+      <UtilHero />
+      <UtilManageSection />
+      <UtilFeaturesSection />
+      <UtilRequirementsSection />
+    </>
+  )
 }

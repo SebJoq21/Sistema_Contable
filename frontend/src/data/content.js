@@ -2,7 +2,17 @@
 // Fuente de verdad visual: docs/informe-replicacion-asesoria.md
 
 export const PHONE = '933 125 560'
+export const PHONE_INTL = '51933125560'
 export const WHATSAPP_URL = 'https://wa.me/51933125560'
+
+// Mensajes WhatsApp por defecto (es_PE). Pendiente texto exacto del usuario (informe §8.6).
+export const WA_MESSAGES = {
+  generic: 'Hola, quisiera más información sobre los servicios de ASESORIA.',
+  costos:
+    'Hola, quisiera consultar costos e instalación del Sistema de Utilitarios SUNAT.',
+  instalacion:
+    'Hola, quisiera solicitar la instalación del Sistema de Utilitarios SUNAT.',
+}
 
 export const NAV_LINKS = [
   { to: '/', label: 'Inicio' },
@@ -126,6 +136,140 @@ export const FINAL_CTA = {
   title: 'Conversemos sobre tu empresa',
   description:
     'Cuéntanos en qué necesitas apoyo y te respondemos con una propuesta clara en menos de 24 horas. El diagnóstico inicial no tiene costo.',
+}
+
+// Página /servicios (§7 del informe). Imágenes stock temporales.
+export const SERVICES_HERO = {
+  label: 'SERVICIOS',
+  title: 'Servicios de asesoría contable, tributaria y laboral',
+  description:
+    'Tres líneas de trabajo que cubren el cumplimiento contable, tributario y laboral de tu empresa en el Perú, con entregables claros y plazos definidos.',
+  // TODO: reemplazar por foto real calculadora/documentos del sitio original
+  image:
+    'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=60',
+}
+
+export const SERVICES_INTRO = {
+  title: 'Llevamos tu contabilidad y te asesoramos en materia contable, tributaria y laboral.',
+  description:
+    'Selecciona el servicio que necesitas y solicita una propuesta: el formulario llega con tu elección ya marcada.',
+}
+
+export const SCOPE_CALLOUT = {
+  title: 'Nuestro alcance',
+  description:
+    'Nos especializamos exclusivamente en asesoría contable, tributaria y laboral. Si necesitas apoyo en alguna de estas áreas, escríbenos y conversamos.',
+}
+
+export const WORK_MODES = {
+  label: 'MODALIDADES DE TRABAJO',
+  title: 'Nos adaptamos al tamaño y al momento de tu empresa',
+  // TODO: reemplazar por foto real laptop/factura del sitio original
+  image:
+    'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=60',
+  cta: 'Solicitar una propuesta',
+  items: [
+    {
+      title: 'Contabilidad completa',
+      icon: 'fileText',
+      description:
+        'Asumimos la contabilidad de tu empresa mes a mes: registro, declaraciones, planillas y estados financieros.',
+    },
+    {
+      title: 'Apoyo especializado',
+      icon: 'percent',
+      description:
+        'Tu equipo lleva la operación diaria y nosotros intervenimos en lo técnico: fiscalizaciones, cierres y planeamiento.',
+    },
+    {
+      title: 'Puesta al día',
+      icon: 'clipboardCheck',
+      description:
+        'Regularizamos periodos atrasados, ordenamos libros y dejamos tu empresa lista para operar sin contingencias.',
+    },
+  ],
+}
+
+export const SERVICES_CTA = {
+  title: '¿No sabes qué servicio necesitas?',
+  description:
+    'Cuéntanos cómo funciona hoy tu empresa y te decimos exactamente qué corresponde, sin costo por el diagnóstico inicial.',
+}
+
+// Página /utilitarios-sunat (§8 del informe).
+export const UTIL_HERO = {
+  label: 'SOFTWARE MULTIEMPRESA PARA WINDOWS',
+  title: 'Sistema de Utilitarios SUNAT',
+  description:
+    'Consultas, descargas y liquidación proyectada para trabajar con las empresas de tu cartera desde una sola aplicación.',
+}
+
+export const UTIL_MANAGE = {
+  label: 'ASESORIA · Versión 1.38',
+  title: 'Toda tu gestión de consultas, organizada por empresa y periodo',
+  description:
+    'Trabaja desde tu computadora y conserva tus reportes en Excel y PDF. Selecciona una empresa, elige el módulo y consulta la información disponible en SUNAT.',
+  cta: 'Consultar costos e instalación',
+  pdfLink: 'Abrir manual completo (PDF)',
+  pdfHref: '/docs/manual-utilitarios-sunat.pdf',
+  modules:
+    'SIRE RVIE/RCE • ENVIO SIRE (EN CONSTRUCCIÓN FINAL) • DECLARACIONES 621 • LIQUIDACION DE IMPUESTOS • CONSULTAS ESPECIFICAS • BUZON SOL • RECIBOS POR HONORARIOS • PAGO DE DETRACCIONES',
+}
+
+export const UTIL_FEATURES = {
+  title: 'Funciones del sistema',
+  items: [
+    {
+      title: 'Consulta SIRE · RVIE y RCE',
+      description:
+        'Descarga propuestas y registros reemplazados, con ventas y compras en Excel. Incluye conceptos e ítems y consulta de validez de comprobantes.',
+    },
+    {
+      title: 'Comprobantes PDF, XML y CDR',
+      description:
+        'Descarga comprobantes de la propuesta y realiza consultas puntuales de documentos emitidos o recibidos, hasta diez por vez.',
+    },
+    {
+      title: 'Declaraciones 621',
+      description:
+        'Obtén constancias y detalles de casillas en PDF por rango de meses, junto con la liquidación en Excel.',
+    },
+    {
+      title: 'Liquidación proyectada de impuestos',
+      description:
+        'Genera hojas de liquidación y determinación 621. Usa saldos y otros datos del mes anterior cuando su declaración ya fue descargada; requiere revisión del contador.',
+    },
+    {
+      title: 'Buzón SOL',
+      description:
+        'Consulta mensajes y notificaciones, descarga documentos y constancias y genera un listado en Excel.',
+    },
+    {
+      title: 'Recibos por honorarios',
+      description:
+        'Consulta los recibos recibidos por la empresa y descarga el reporte Excel y los PDF oficiales; XML opcional.',
+    },
+    {
+      title: 'Consulta de pagos de detracciones',
+      description:
+        'Descarga constancias PDF y reportes Excel por emisor y adquiriente. Consulta depósitos realizados; no ejecuta pagos.',
+    },
+    {
+      title: 'Envío SIRE · en construcción final',
+      description:
+        'Módulo en desarrollo para preparar propuestas editables y reemplazar o complementar información. No se anuncia como funcionalidad terminada.',
+      highlight: true,
+    },
+  ],
+}
+
+export const UTIL_REQUIREMENTS = {
+  title: 'Qué necesitas para empezar',
+  paragraphs: [
+    'Windows 10 u 11, conexión a internet, Edge o Chrome y Excel o un programa compatible. Para cada empresa necesitas su RUC, usuario y Clave SOL. La licencia se activa para una computadora.',
+    'La información se organiza por empresa y periodo en tu equipo. Las descargas dependen de la disponibilidad de SUNAT.',
+  ],
+  cta: 'Solicitar instalación por WhatsApp',
 }
 
 export const FOOTER = {

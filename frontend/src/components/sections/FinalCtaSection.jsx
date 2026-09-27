@@ -2,12 +2,12 @@ import { Link } from 'react-router-dom'
 import { MessageCircle } from 'lucide-react'
 import { FINAL_CTA, PHONE, WHATSAPP_URL } from '../../data/content.js'
 
-export default function FinalCtaSection() {
+export default function FinalCtaSection({ title = FINAL_CTA.title, description = FINAL_CTA.description }) {
   return (
     <section className="bg-[#132339]">
       <div className="mx-auto max-w-[1280px] px-4 py-16 text-center text-white">
-        <h2 className="font-serif text-3xl md:text-4xl">{FINAL_CTA.title}</h2>
-        <p className="mx-auto mt-3 max-w-xl text-slate-300">{FINAL_CTA.description}</p>
+        <h2 className="font-serif text-3xl md:text-4xl">{title}</h2>
+        <p className="mx-auto mt-3 max-w-xl text-slate-300">{description}</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <a
             href={WHATSAPP_URL}
