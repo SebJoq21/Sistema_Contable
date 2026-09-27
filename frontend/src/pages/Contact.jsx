@@ -1,5 +1,11 @@
-import Stub from './Stub.jsx'
+import ContactHero from '../components/sections/ContactHero.jsx'
+import ContactMainSection from '../components/sections/ContactMainSection.jsx'
 
 export default function Contact() {
-  return <Stub label="CONTACTO" title="Contacto — Solicitar asesoría" />
+  return (
+    <>
+      <ContactHero />
+      <ContactMainSection />
+    </>
+  )
 }

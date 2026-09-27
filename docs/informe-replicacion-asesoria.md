@@ -112,6 +112,8 @@ src/
 ├── components/sections/Hero.jsx, StatsBar.jsx, ServicesSection.jsx, SunatSystemSection.jsx, WhyChooseUsSection.jsx, ProcessSection.jsx, FinalCtaSection.jsx
 ├── components/sections (páginas internas)/ServicesHero.jsx, ServicesIntroSection.jsx, WorkModesSection.jsx, UtilHero.jsx, UtilManageSection.jsx, UtilFeaturesSection.jsx, UtilRequirementsSection.jsx, AboutHero.jsx, AboutHistorySection.jsx, AboutMissionSection.jsx, BlogHero.jsx, BlogGridSection.jsx
 ├── components/blog/BlogPostCard.jsx
+├── components/contact/ContactForm.jsx, DirectContactCard.jsx, LocationMapCard.jsx
+├── components/ui (contacto)/FormInput.jsx, FormSelect.jsx, FormTextarea.jsx, Checkbox.jsx
 ├── pages/BlogPost.jsx (stub temporal del detalle /blog/:slug)
 ├── utils/whatsapp.js  # buildWhatsAppUrl(message) + openWhatsApp(message), teléfono 51933125560
 ├── pages/Home.jsx, Services.jsx, UtilitariosSunat.jsx, About.jsx, Blog.jsx, Contact.jsx
@@ -279,10 +281,33 @@ src/components/
 ### 10.8 Pendiente
 - Imágenes reales de los 4 artículos, detalle `/blog/:slug`, confirmar si hay más de 4 o paginación.
 
-## 11. Contenido pendiente de confirmar
+## 11. Página: `/contacto`
 
-Inicio, Servicios, Utilitarios, Nosotros y Blog (listado) documentados. Falta: detalle Blog, Contacto (campos form), logo HD, fotos reales, manual PDF real, mensaje WhatsApp de "Solicitar instalación".
+> Header y footer idénticos a §4 y §5.8, link activo **"Contacto"**. Sin CTA final: pasa directo del formulario al footer.
 
-## 12. Recomendación de siguiente paso
+### 11.1 Hero
+- Fondo navy + foto stock escritorio derecha con overlay. Label **"CONTACTO"**, H1 "Solicita tu asesoría", párrafo "<24h + WhatsApp directo", separador naranja.
 
-Con capturas de **Contacto** (+ detalle de artículos) se completa el sitio. Mientras tanto alcanza para **Inicio, Servicios, Utilitarios SUNAT, Nosotros y Blog** en React + Vite.
+### 11.2 Principal: formulario + sidebar (fondo gris, form 2fr + sidebar 1fr)
+- Card formulario blanca: H2 "Cuéntanos qué necesitas" + nota de obligatorios. Grid 2 col: Nombre* (`Ej. María Fernández`), Empresa opcional, Email* , Teléfono* (`9XX XXX XXX`); ancho completo: Servicio* (select `Selecciona una opción`), Mensaje* (placeholder régimen/trabajadores/necesidad). Checkbox autorización WhatsApp/SMS. Botón naranja con avión de papel "Enviar consulta".
+- **Opciones del select (confirmadas 2026-09-27):** Asesoría Contable, Asesoría Tributaria, Asesoría Laboral, Sistema de Utilitarios SUNAT, Consulta General.
+- **Envío (decisión 2026-09-27):** WhatsApp redirect — arma mensaje con los campos y abre `wa.me` vía `buildWhatsAppUrl`. Sin backend.
+- Sidebar: card navy "Contacto directo" (botón verde full-width mensaje genérico, redes naranjas, zona nacional, <24h hábiles) + card blanca con mapa Leaflet+OSM de Perú/Sudamérica sin pin y texto de atención remota nacional.
+
+### 11.3 Footer
+- Idéntico a §5.8, sin CTA intermedio.
+
+### 11.4 Componentes nuevos
+```
+src/components/
+├── ui/FormInput.jsx, FormSelect.jsx, FormTextarea.jsx, Checkbox.jsx
+└── contact/ContactForm.jsx, DirectContactCard.jsx, LocationMapCard.jsx
+```
+
+## 12. Contenido pendiente de confirmar
+
+Las 6 páginas documentadas. Falta: detalle Blog, logo HD, fotos reales, manual PDF real, mensaje WhatsApp de "Solicitar instalación".
+
+## 13. Recomendación de siguiente paso
+
+Detalle de artículos `/blog/:slug` + activos reales (logo, fotos, PDF). El sitio base en React + Vite ya cubre las 6 páginas.

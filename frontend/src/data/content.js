@@ -357,6 +357,59 @@ export const BLOG_CTA = {
     'Los artículos orientan, pero cada empresa es distinta. Escríbenos y revisamos tu caso puntual.',
 }
 
+// Página /contacto (§11 del informe). Foto stock temporal.
+export const CONTACT_HERO = {
+  label: 'CONTACTO',
+  title: 'Solicita tu asesoría',
+  description:
+    'Completa el formulario y te respondemos en menos de 24 horas. Si prefieres, escríbenos directamente por WhatsApp.',
+  // TODO: reemplazar por foto real de escritorio del sitio original
+  image:
+    'https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=800&q=60',
+}
+
+export const CONTACT_FORM = {
+  title: 'Cuéntanos qué necesitas',
+  subtitle: 'Los campos marcados con asterisco son obligatorios.',
+  fields: {
+    name: { label: 'Nombre completo', placeholder: 'Ej. María Fernández' },
+    company: { label: 'Empresa (opcional)', placeholder: 'Razón social o nombre comercial' },
+    email: { label: 'Correo electrónico', placeholder: 'nombre@empresa.com' },
+    phone: { label: 'Teléfono / WhatsApp', placeholder: '9XX XXX XXX' },
+    service: { label: 'Servicio de interés', placeholder: 'Selecciona una opción' },
+    message: {
+      label: 'Mensaje',
+      placeholder:
+        'Cuéntanos brevemente el régimen de tu empresa, cuántos trabajadores tiene y qué necesitas resolver.',
+    },
+  },
+  // Opciones confirmadas por el usuario (2026-09-27).
+  serviceOptions: [
+    'Asesoría Contable',
+    'Asesoría Tributaria',
+    'Asesoría Laboral',
+    'Sistema de Utilitarios SUNAT',
+    'Consulta General',
+  ],
+  consent: 'Autorizo que me contacten por WhatsApp o mensaje de texto.',
+  submit: 'Enviar consulta',
+}
+
+export const CONTACT_SIDEBAR = {
+  title: 'Contacto directo',
+  description:
+    '¿Prefieres conversar ahora? Escríbenos por WhatsApp y te atendemos de inmediato en horario de oficina.',
+  whatsappCta: 'WhatsApp 933 125 560',
+  follow: 'Síguenos:',
+  zoneTitle: 'Zona de atención',
+  zoneText: 'Perú — atención a nivel nacional',
+  timeTitle: 'Tiempo de respuesta',
+  timeText: 'Menos de 24 horas hábiles',
+  mapTitle: 'Perú — atención a nivel nacional',
+  mapText:
+    'Trabajamos de forma remota con empresas de todas las regiones del país, con reuniones virtuales y documentación digital.',
+}
+
 export const FOOTER = {
   description:
     'Estudio de asesoría empresarial en el Perú. Acompañamos a empresas y contadores en el cumplimiento contable, tributario y laboral, y en la automatización de sus procesos con el Sistema de Utilitarios SUNAT.',
