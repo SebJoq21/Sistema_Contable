@@ -1,7 +1,7 @@
 export default function IconCard({ icon, title, description, variant = 'light', step, children }) {
   const iconCls =
     variant === 'dark'
-      ? 'bg-[#132339] text-white'
+      ? 'bg-[#132339] text-white group-hover:bg-[#E15B32]'
       : 'bg-[#FBE3D8] text-[#E15B32] group-hover:bg-[#E15B32] group-hover:text-white'
   return (
     <article className="group relative flex h-full flex-col rounded-2xl border border-[#E7E9EC] bg-white p-6 shadow-[0_10px_30px_rgba(21,34,56,0.06)] transition-all duration-300 hover:-translate-y-1 hover:border-[#E15B32] hover:shadow-[0_20px_45px_rgba(225,91,50,0.18)]">

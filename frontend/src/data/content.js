@@ -270,23 +270,19 @@ export const UTIL_REQUIREMENTS = {
   cta: 'Solicitar instalación por WhatsApp',
 }
 
-// Página /nosotros (§9 del informe). Foto stock temporal.
+// Página /nosotros (§9 del informe).
 export const ABOUT_HERO = {
   label: 'NOSOTROS',
   title: 'Un equipo contable que acompaña, no solo declara',
   description:
     'Somos un estudio de profesionales contables comprometidos con el cumplimiento normativo y el crecimiento de nuestros clientes en todo el Perú.',
-  // TODO: reemplazar por foto real de reunión del sitio original
-  image:
-    'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=60',
+  image: '/Nosotros/hero-bg-nosotros.png',
 }
 
 export const ABOUT_HISTORY = {
   label: 'NUESTRA HISTORIA',
   title: 'Más de 25 años ordenando la contabilidad de empresas peruanas',
-  // TODO: reemplazar por foto real de reunión/tablet del sitio original
-  image:
-    'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=60',
+  image: '/Nosotros/nuestra-historia.png',
   paragraphs: [
     'Con más de 25 años de experiencia en el ámbito contable, tributario y laboral en el Perú, ASESORIA acompaña a empresas y contadores que necesitan algo más que un contador que firme declaraciones: necesitan entender sus números, anticiparse a los vencimientos y tomar decisiones con información confiable.',
     'Desde entonces atendemos a empresas de servicios, comercio, construcción y emprendimientos en crecimiento, así como a colegas contadores que delegan en nosotros la parte más técnica o más repetitiva de su carga de trabajo.',
