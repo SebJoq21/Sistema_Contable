@@ -9,7 +9,7 @@ export interface ListItem {
 export type ArticleBlock =
   | { type: 'paragraph'; text: string; boldLead?: string }
   | { type: 'heading'; text: string }
-  | { type: 'image'; caption: string }
+  | { type: 'image'; caption: string; src?: string }
   | { type: 'orderedList'; items: ListItem[] }
   | { type: 'unorderedList'; items: ListItem[] }
 
@@ -49,6 +49,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: 'image',
+        src: '/Blog/articulo1.png',
         caption:
           'Resolución N° 000041-2026-SUNAT/700000, publicada en El Peruano el 30 de agosto de 2026.',
       },

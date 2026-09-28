@@ -63,7 +63,7 @@ export default function ArticleBodyRenderer({ body = [], image, imageAlt = '' }:
             return (
               <figure key={i}>
                 <img
-                  src={image}
+                  src={block.src ?? image}
                   alt={imageAlt}
                   className="w-full rounded-2xl object-cover"
                   loading="lazy"

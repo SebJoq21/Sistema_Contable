@@ -1,4 +1,4 @@
-import { CalendarDays, ClipboardList, FileText, Workflow } from 'lucide-react'
+import { CalendarDays, ClipboardList, FilePenLine, Share2 } from 'lucide-react'
 import type { ReactNode } from 'react'
 import SectionLabel from '../ui/SectionLabel'
 import IconCard from '../ui/IconCard'
@@ -6,8 +6,8 @@ import { PROCESS } from '../../data/content'
 
 const ICONS: Record<string, ReactNode> = {
   clipboard: <ClipboardList size={22} />,
-  fileText: <FileText size={22} />,
-  workflow: <Workflow size={22} />,
+  fileText: <FilePenLine size={22} />,
+  workflow: <Share2 size={22} />,
   calendar: <CalendarDays size={22} />,
 }
 

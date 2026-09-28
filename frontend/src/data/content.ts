@@ -385,7 +385,7 @@ export const ABOUT_MISSION: {
   title: string
   subtitle: string
   big: IconTextItem[]
-  values: TitleDescription[]
+  values: IconTextItem[]
 } = {
   title: 'Misión, visión y valores',
   subtitle:
@@ -407,21 +407,25 @@ export const ABOUT_MISSION: {
   values: [
     {
       title: 'Compromiso',
+      icon: 'handshake',
       description:
         'Asumimos los plazos de tu empresa como propios y respondemos por cada entrega.',
     },
     {
       title: 'Confidencialidad',
+      icon: 'shieldCheck',
       description:
         'Reserva absoluta sobre la información contable, tributaria y laboral que administramos.',
     },
     {
       title: 'Actualización permanente',
+      icon: 'refreshCw',
       description:
         'Formación continua del equipo frente a cada cambio normativo.',
     },
     {
       title: 'Cercanía',
+      icon: 'messagesSquare',
       description:
         'Trato directo, sin intermediarios y en un lenguaje que se entiende.',
     },

@@ -1,4 +1,4 @@
-import { Diamond, Eye, Target } from 'lucide-react'
+import { Eye, Handshake, MessagesSquare, RefreshCw, ShieldCheck, Target } from 'lucide-react'
 import type { ReactNode } from 'react'
 import IconCard from '../ui/IconCard'
 import { ABOUT_MISSION } from '../../data/content'
@@ -6,6 +6,13 @@ import { ABOUT_MISSION } from '../../data/content'
 const BIG_ICONS: Record<string, ReactNode> = {
   target: <Target size={22} />,
   eye: <Eye size={22} />,
+}
+
+const VALUE_ICONS: Record<string, ReactNode> = {
+  handshake: <Handshake size={22} />,
+  shieldCheck: <ShieldCheck size={22} />,
+  refreshCw: <RefreshCw size={22} />,
+  messagesSquare: <MessagesSquare size={22} />,
 }
 
 export default function AboutMissionSection() {
@@ -30,7 +37,7 @@ export default function AboutMissionSection() {
           {ABOUT_MISSION.values.map((v) => (
             <IconCard
               key={v.title}
-              icon={<Diamond size={22} />}
+              icon={VALUE_ICONS[v.icon]}
               title={v.title}
               description={v.description}
               variant="dark"
