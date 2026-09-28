@@ -10,7 +10,7 @@ export default function FormTextarea({ label, required, error, ...props }: FormT
   return (
     <label className="block">
       <span className="mb-1.5 block text-sm font-semibold text-[#152238]">
-        {label} {required && <span className="text-[#E15B32]">*</span>}
+        {label} {required && <span className="text-brick">*</span>}
       </span>
       <textarea
         required={required}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: reemplazar por el dominio final de producción
+Sitemap: https://www.asesoria.pe/sitemap.xml

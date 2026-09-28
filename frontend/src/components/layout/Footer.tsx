@@ -19,7 +19,7 @@ export default function Footer() {
           <ul className="space-y-2 text-sm">
             {NAV_LINKS.map((l) => (
               <li key={l.to}>
-                <Link to={l.to} className="transition-colors hover:text-[#E15B32]">{l.label}</Link>
+                <Link to={l.to} className="transition-colors hover:text-brick">{l.label}</Link>
               </li>
             ))}
           </ul>
@@ -29,7 +29,7 @@ export default function Footer() {
           <ul className="space-y-2 text-sm">
             {FOOTER_SERVICES.map((s) => (
               <li key={s.label}>
-                <Link to={s.to} className="transition-colors hover:text-[#E15B32]">{s.label}</Link>
+                <Link to={s.to} className="transition-colors hover:text-brick">{s.label}</Link>
               </li>
             ))}
           </ul>
@@ -54,7 +54,7 @@ export default function Footer() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noreferrer"
-            className="mt-4 inline-flex rounded-full bg-[#E15B32] px-5 py-2.5 text-sm font-semibold text-white"
+            className="mt-4 inline-flex rounded-full bg-brick px-5 py-2.5 text-sm font-semibold text-white"
           >
             Solicitar asesoría
           </a>
@@ -64,10 +64,10 @@ export default function Footer() {
         <div className="mx-auto flex max-w-[1200px] flex-col justify-between gap-2 px-6 py-4 text-xs md:flex-row">
           <span>© 2026 ASESORIA. Todos los derechos reservados.</span>
           <span className="flex flex-wrap gap-x-4 gap-y-1">
-            <Link to="/legal/terminos-y-condiciones" className="transition-colors hover:text-[#E15B32]">
+            <Link to="/legal/terminos-y-condiciones" className="transition-colors hover:text-brick">
               Términos y condiciones
             </Link>
-            <Link to="/legal/politica-de-privacidad" className="transition-colors hover:text-[#E15B32]">
+            <Link to="/legal/politica-de-privacidad" className="transition-colors hover:text-brick">
               Política de privacidad
             </Link>
             <span>Contable, Tributaria, Laboral e Integrados</span>

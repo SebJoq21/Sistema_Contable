@@ -36,7 +36,7 @@ export default function BlogPostCard({ post }: BlogPostCardProps) {
         </p>
         <Link
           to={`/blog/${post.slug}`}
-          className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#E15B32] hover:text-[#c94e2a]"
+          className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brick hover:text-brick-dark"
         >
           Leer artículo <ArrowRight size={16} />
         </Link>

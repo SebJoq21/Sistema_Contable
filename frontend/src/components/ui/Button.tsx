@@ -4,8 +4,8 @@ import type { ReactNode } from 'react'
 type ButtonVariant = 'primary' | 'brick' | 'outline-dark' | 'outline-light' | 'whatsapp'
 
 const STYLES: Record<ButtonVariant, string> = {
-  primary: 'bg-[#E15B32] text-white hover:bg-[#c94e2a]',
-  brick: 'bg-[#C1481F] text-white hover:bg-[#a53e1a]',
+  primary: 'bg-brick text-white hover:bg-brick-dark',
+  brick: 'bg-brick text-white hover:bg-brick-dark',
   'outline-dark': 'border border-[#152238] text-[#152238] hover:bg-[#152238] hover:text-white',
   'outline-light': 'border border-white/70 text-white hover:bg-white hover:text-[#132339]',
   whatsapp: 'bg-[#25D366] text-white hover:bg-[#1eb85a]',

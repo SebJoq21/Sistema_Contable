@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: reemplazar https://www.asesoria.pe por el dominio final de producción -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.asesoria.pe/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.asesoria.pe/servicios</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.asesoria.pe/utilitarios-sunat</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.asesoria.pe/nosotros</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.asesoria.pe/blog</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.asesoria.pe/blog/sunat-amplia-plazo-sire-2027</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.asesoria.pe/blog/planilla-electronica-errores-sunafil</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.asesoria.pe/blog/sire-que-cambia-para-tu-empresa</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.asesoria.pe/blog/cronograma-obligaciones-tributarias</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.asesoria.pe/contacto</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.asesoria.pe/legal/terminos-y-condiciones</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.asesoria.pe/legal/politica-de-privacidad</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

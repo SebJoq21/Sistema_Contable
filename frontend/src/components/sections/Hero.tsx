@@ -16,7 +16,7 @@ export default function Hero() {
       <div className="mt-8 flex flex-wrap gap-3">
         <Link
           to="/contacto"
-          className="rounded-full bg-[#E15B32] px-6 py-3 text-sm font-semibold text-white hover:bg-[#c94e2a]"
+            className="rounded-full bg-brick px-6 py-3 text-sm font-semibold text-white hover:bg-brick-dark"
         >
           {HERO.primaryCta} →
         </Link>

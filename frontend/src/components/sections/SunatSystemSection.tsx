@@ -22,7 +22,7 @@ export default function SunatSystemSection() {
           </ul>
           <Link
             to="/utilitarios-sunat"
-            className="mt-6 inline-flex rounded-full bg-[#E15B32] px-6 py-3 text-sm font-semibold text-white hover:bg-[#c94e2a]"
+            className="mt-6 inline-flex rounded-full bg-brick px-6 py-3 text-sm font-semibold text-white hover:bg-brick-dark"
           >
             {SUNAT_SYSTEM.cta} â†’
           </Link>

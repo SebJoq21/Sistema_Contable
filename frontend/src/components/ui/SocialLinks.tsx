@@ -32,8 +32,8 @@ type SocialLinksVariant = 'outline' | 'solid'
 
 const CIRCLE: Record<SocialLinksVariant, string> = {
   outline:
-    'border border-white/20 text-white hover:border-[#E15B32] hover:bg-[#E15B32]',
-  solid: 'bg-[#E15B32] text-white hover:bg-[#c94e2a]',
+    'border border-white/20 text-white hover:border-brick hover:bg-brick',
+  solid: 'bg-brick text-white hover:bg-brick-dark',
 }
 
 interface SocialLinksProps {

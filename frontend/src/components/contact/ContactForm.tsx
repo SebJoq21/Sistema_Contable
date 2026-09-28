@@ -150,7 +150,7 @@ export default function ContactForm() {
         </Checkbox>
         <button
           type="submit"
-          className="inline-flex items-center gap-2 rounded-full bg-[#E15B32] px-6 py-3 text-sm font-semibold text-white hover:bg-[#c94e2a]"
+          className="inline-flex items-center gap-2 rounded-full bg-brick px-6 py-3 text-sm font-semibold text-white hover:bg-brick-dark"
         >
           <Send size={16} /> {CONTACT_FORM.submit}
         </button>

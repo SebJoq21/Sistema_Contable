@@ -12,7 +12,7 @@ export default function FormSelect({ label, required, placeholder, options, erro
   return (
     <label className="block">
       <span className="mb-1.5 block text-sm font-semibold text-[#152238]">
-        {label} {required && <span className="text-[#E15B32]">*</span>}
+        {label} {required && <span className="text-brick">*</span>}
       </span>
       <select
         required={required}

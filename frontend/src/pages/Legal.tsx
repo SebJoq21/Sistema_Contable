@@ -14,7 +14,7 @@ export default function Legal() {
         <div className="mx-auto max-w-[1200px] px-6 py-16">
           <SectionLabel>LEGAL</SectionLabel>
           <h1 className="mt-3 font-serif text-3xl text-[#152238]">Documento no encontrado</h1>
-          <Link to="/" className="mt-4 inline-block text-sm font-semibold text-[#E15B32]">
+          <Link to="/" className="mt-4 inline-block text-sm font-semibold text-brick">
             ← Volver al inicio
           </Link>
         </div>

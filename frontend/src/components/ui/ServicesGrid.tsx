@@ -15,7 +15,7 @@ export default function ServicesGrid() {
     <div className="grid gap-5 md:grid-cols-3">
       {SERVICES.map((s) => (
         <IconCard key={s.title} icon={ICONS[s.icon]} title={s.title} description={s.description}>
-          <Link to="/contacto" className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#E15B32] hover:text-[#c94e2a]">
+          <Link to="/contacto" className="inline-flex items-center gap-1.5 text-sm font-semibold text-brick hover:text-brick-dark">
             Solicitar este servicio <ArrowRight size={16} />
           </Link>
         </IconCard>
