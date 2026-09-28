@@ -5,6 +5,11 @@ export const PHONE = '933 125 560'
 export const PHONE_INTL = '51933125560'
 export const WHATSAPP_URL = 'https://wa.me/51933125560'
 
+export const SOCIAL_LINKS = {
+  facebook: 'https://www.facebook.com/people/Asesores-Consultores/61591517112737/',
+  instagram: 'https://www.instagram.com/asesoresconsultores',
+}
+
 // Mensajes WhatsApp (es_PE). Genérico y costos confirmados por el usuario
 // probando el sitio real; instalacion usa el texto de costos por defecto.
 export const WA_MESSAGES = {

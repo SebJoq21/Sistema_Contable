@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
-import { AtSign, Clock, Globe, MapPin, MessageCircle } from 'lucide-react'
+import { Clock, MapPin, MessageCircle } from 'lucide-react'
 import { FOOTER, NAV_LINKS, PHONE, WHATSAPP_URL } from '../../data/content.js'
 import Logo from '../ui/Logo.jsx'
+import SocialLinks from '../ui/SocialLinks.jsx'
 
 export default function Footer() {
   return (
@@ -45,13 +46,8 @@ export default function Footer() {
               <Clock size={16} /> Respuesta en menos de 24 horas
             </li>
           </ul>
-          <div className="mt-4 flex items-center gap-2">
-            <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/20">
-              <Globe size={16} />
-            </span>
-            <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/20">
-              <AtSign size={16} />
-            </span>
+          <div className="mt-4">
+            <SocialLinks variant="outline" />
           </div>
           <a
             href={WHATSAPP_URL}

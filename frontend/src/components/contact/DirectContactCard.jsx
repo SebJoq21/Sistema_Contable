@@ -1,6 +1,7 @@
-import { AtSign, Clock, Globe, MapPin, MessageCircle } from 'lucide-react'
+import { Clock, MapPin, MessageCircle } from 'lucide-react'
 import { CONTACT_SIDEBAR, PHONE, WA_MESSAGES } from '../../data/content.js'
 import { buildWhatsAppUrl } from '../../utils/whatsapp.js'
+import SocialLinks from '../ui/SocialLinks.jsx'
 
 export default function DirectContactCard() {
   return (
@@ -18,13 +19,8 @@ export default function DirectContactCard() {
         <MessageCircle size={18} /> {CONTACT_SIDEBAR.whatsappCta}
       </a>
       <p className="mt-5 text-sm font-semibold">{CONTACT_SIDEBAR.follow}</p>
-      <div className="mt-2 flex items-center gap-2">
-        <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#E15B32]">
-          <Globe size={16} />
-        </span>
-        <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#E15B32]">
-          <AtSign size={16} />
-        </span>
+      <div className="mt-2">
+        <SocialLinks variant="solid" />
       </div>
       <hr className="my-5 border-white/15" />
       <ul className="space-y-4 text-sm">
