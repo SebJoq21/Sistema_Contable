@@ -61,11 +61,11 @@ export default function ArticleBodyRenderer({ body = [], image, imageAlt = '' }:
             )
           case 'image':
             return (
-              <figure key={i}>
+              <figure key={i} className="overflow-hidden">
                 <img
                   src={block.src ?? image}
                   alt={imageAlt}
-                  className="w-full rounded-2xl object-cover"
+                  className="max-h-[520px] w-full rounded-2xl object-cover"
                   loading="lazy"
                 />
                 <figcaption className="mt-2 text-center text-sm italic text-[#5B6B7D]">

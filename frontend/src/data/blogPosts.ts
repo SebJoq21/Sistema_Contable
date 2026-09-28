@@ -49,7 +49,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: 'image',
-        src: '/Blog/articulo1.png',
+        src: '/Blog/articulo1-real.png',
         caption:
           'Resolución N° 000041-2026-SUNAT/700000, publicada en El Peruano el 30 de agosto de 2026.',
       },
