@@ -5,7 +5,7 @@ import { buildWhatsAppUrl } from '../../utils/whatsapp'
 export default function UtilRequirementsSection() {
   return (
     <section className="bg-white">
-      <div className="mx-auto max-w-[1280px] px-4 py-16">
+      <div className="mx-auto max-w-[1200px] px-6 py-16">
         <h2 className="font-serif text-3xl text-[#152238] md:text-4xl">
           {UTIL_REQUIREMENTS.title}
         </h2>

@@ -13,7 +13,7 @@ export default function Services() {
       <Reveal><ServicesIntroSection /></Reveal>
       <Reveal>
         <section className="bg-white">
-          <div className="mx-auto max-w-[1280px] px-4 pb-16">
+          <div className="mx-auto max-w-[1200px] px-6 pb-16">
             <CalloutBox title={SCOPE_CALLOUT.title} description={SCOPE_CALLOUT.description} />
           </div>
         </section>

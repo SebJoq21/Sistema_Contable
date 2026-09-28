@@ -7,7 +7,7 @@ import SocialLinks from '../ui/SocialLinks'
 export default function Footer() {
   return (
     <footer className="bg-[#0F1C2E] text-slate-300">
-      <div className="mx-auto grid max-w-[1280px] gap-10 px-4 py-14 md:grid-cols-4">
+      <div className="mx-auto grid max-w-[1200px] gap-10 px-6 py-14 md:grid-cols-4">
         <div>
           <div className="inline-block rounded-xl bg-white px-5 py-4">
             <Logo variant="full" />
@@ -61,7 +61,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-[1280px] flex-col justify-between gap-2 px-4 py-4 text-xs md:flex-row">
+        <div className="mx-auto flex max-w-[1200px] flex-col justify-between gap-2 px-6 py-4 text-xs md:flex-row">
           <span>© 2026 ASESORIA. Todos los derechos reservados.</span>
           <span>Contable, Tributaria, Laboral e Integrados</span>
         </div>

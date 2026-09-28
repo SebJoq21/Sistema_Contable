@@ -14,7 +14,7 @@ const ICONS: Record<string, ReactNode> = {
 export default function ProcessSection() {
   return (
     <section className="bg-white">
-      <div className="mx-auto max-w-[1280px] px-4 py-16">
+      <div className="mx-auto max-w-[1200px] px-6 py-16">
         <SectionLabel>CÓMO TRABAJAMOS</SectionLabel>
         <h2 className="mt-3 font-serif text-3xl text-[#152238] md:text-4xl">
           Un proceso claro, de principio a fin

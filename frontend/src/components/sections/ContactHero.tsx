@@ -5,7 +5,7 @@ import { CONTACT_HERO } from '../../data/content'
 export default function ContactHero() {
   return (
     <section className="bg-[#132339]">
-      <div className="mx-auto max-w-[1280px] px-4 py-16 text-white md:py-20">
+      <div className="mx-auto max-w-[1200px] px-6 py-16 text-white md:py-20">
         <SectionLabel>{CONTACT_HERO.label}</SectionLabel>
         <h1 className="mt-3 max-w-2xl font-serif text-3xl leading-tight md:text-5xl">
           {CONTACT_HERO.title}

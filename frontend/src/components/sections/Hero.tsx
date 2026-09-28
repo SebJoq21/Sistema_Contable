@@ -11,7 +11,7 @@ export default function Hero() {
       title={HERO.title}
       subtitle={HERO.description}
       titleClassName="mt-6 max-w-2xl font-serif text-4xl leading-tight text-white md:text-6xl"
-      contentClassName="relative z-10 mx-auto max-w-[1280px] px-4 py-20 text-white md:py-28"
+      contentClassName="relative z-10 mx-auto max-w-[1200px] px-6 py-20 text-white md:py-28"
     >
       <div className="mt-8 flex flex-wrap gap-3">
         <Link

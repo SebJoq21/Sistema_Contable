@@ -1,12 +1,13 @@
 import { NavLink, Link } from 'react-router-dom'
 import { Phone } from 'lucide-react'
-import { NAV_LINKS, PHONE } from '../../data/content'
+import { NAV_LINKS, PHONE, WA_MESSAGES } from '../../data/content'
+import { buildWhatsAppUrl } from '../../utils/whatsapp'
 import Logo from '../ui/Logo'
 
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-[#E7E9EC] bg-white/95 backdrop-blur">
-      <div className="mx-auto flex h-24 max-w-[1280px] items-center justify-between gap-4 px-6">
+      <div className="mx-auto flex h-24 max-w-[1200px] items-center justify-between gap-4 px-6">
         <Link to="/" aria-label="ASESORIA - inicio" className="shrink-0">
           <Logo variant="compact" />
         </Link>
@@ -29,7 +30,9 @@ export default function Header() {
         </nav>
         <div className="flex items-center gap-3">
           <a
-            href={`tel:${PHONE.replace(/\s/g, '')}`}
+            href={buildWhatsAppUrl(WA_MESSAGES.generic)}
+            target="_blank"
+            rel="noreferrer"
             className="hidden items-center gap-1.5 text-sm font-semibold whitespace-nowrap text-[#152238] md:flex"
           >
             <Phone size={16} className="text-[#E15B32]" /> {PHONE}

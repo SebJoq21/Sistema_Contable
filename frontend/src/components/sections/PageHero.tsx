@@ -25,7 +25,7 @@ export default function PageHero({
   children,
   overlay = DEFAULT_OVERLAY,
   titleClassName = 'mt-3 max-w-2xl font-serif text-3xl leading-tight text-white md:text-5xl',
-  contentClassName = 'relative z-10 mx-auto max-w-[1280px] px-4 py-16 text-white md:py-20',
+  contentClassName = 'relative z-10 mx-auto max-w-[1200px] px-6 py-16 text-white md:py-20',
 }: PageHeroProps) {
   return (
     <section className="relative overflow-hidden bg-[#132339]">

@@ -5,7 +5,7 @@ import { ABOUT_HISTORY } from '../../data/content'
 export default function AboutHistorySection() {
   return (
     <section className="bg-white">
-      <div className="mx-auto grid max-w-[1280px] items-center gap-10 px-4 py-16 md:grid-cols-2">
+      <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-6 py-16 md:grid-cols-2">
         <div className="relative">
           <div className="absolute -bottom-3 -left-3 h-full w-full rounded-[20px] border border-[#E15B32]" aria-hidden="true" />
           <img

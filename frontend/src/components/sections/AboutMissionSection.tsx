@@ -18,7 +18,7 @@ const VALUE_ICONS: Record<string, ReactNode> = {
 export default function AboutMissionSection() {
   return (
     <section className="bg-[#F6F7F9]">
-      <div className="mx-auto max-w-[1280px] px-4 py-16 text-center">
+      <div className="mx-auto max-w-[1200px] px-6 py-16 text-center">
         <h2 className="font-serif text-3xl text-[#152238] md:text-4xl">
           {ABOUT_MISSION.title}
         </h2>

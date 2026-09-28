@@ -11,7 +11,7 @@ export default function UtilHero() {
         className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-[#132339] via-[#132339]/90 to-[#132339]/40" aria-hidden="true" />
-      <div className="relative mx-auto max-w-[1280px] px-4 py-16 md:py-20">
+      <div className="relative mx-auto max-w-[1200px] px-6 py-16 md:py-20">
         <SectionLabel>{UTIL_HERO.label}</SectionLabel>
         <h1 className="mt-3 max-w-2xl font-serif text-3xl leading-tight text-white md:text-5xl">
           {UTIL_HERO.title}

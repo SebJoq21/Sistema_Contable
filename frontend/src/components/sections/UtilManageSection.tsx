@@ -8,7 +8,7 @@ import { buildWhatsAppUrl } from '../../utils/whatsapp'
 export default function UtilManageSection() {
   return (
     <section className="bg-white">
-      <div className="mx-auto grid max-w-[1280px] items-center gap-10 px-4 py-16 md:grid-cols-2">
+      <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-6 py-16 md:grid-cols-2">
         <div>
           <SectionLabel uppercase={false}>{UTIL_MANAGE.label}</SectionLabel>
           <h2 className="mt-3 font-serif text-3xl text-[#152238] md:text-4xl">

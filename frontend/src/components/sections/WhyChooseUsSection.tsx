@@ -14,7 +14,7 @@ const ICONS: Record<string, ReactNode> = {
 export default function WhyChooseUsSection() {
   return (
     <section className="bg-[#F6F7F9]">
-      <div className="mx-auto max-w-[1280px] px-4 py-16">
+      <div className="mx-auto max-w-[1200px] px-6 py-16">
         <SectionLabel>NUESTRA DIFERENCIA</SectionLabel>
         <h2 className="mt-3 font-serif text-3xl text-[#152238] md:text-4xl">¿Por qué elegirnos?</h2>
         <p className="mt-2 max-w-2xl text-[#5B6B7D]">

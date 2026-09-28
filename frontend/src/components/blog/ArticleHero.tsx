@@ -12,7 +12,7 @@ interface ArticleHeroProps {
 export default function ArticleHero({ title, dateDisplay, tag }: ArticleHeroProps) {
   return (
     <section className="bg-[#132339]">
-      <div className="mx-auto max-w-[1280px] px-4 py-12 text-white md:py-16">
+      <div className="mx-auto max-w-[1200px] px-6 py-12 text-white md:py-16">
         <Link
           to="/blog"
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-300 hover:text-white"

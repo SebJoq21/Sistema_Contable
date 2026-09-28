@@ -15,7 +15,7 @@ export default function BlogPost() {
   if (!post) {
     return (
       <section className="bg-white">
-        <div className="mx-auto max-w-[1280px] px-4 py-16">
+        <div className="mx-auto max-w-[1200px] px-6 py-16">
           <SectionLabel>BLOG</SectionLabel>
           <h1 className="mt-3 font-serif text-3xl text-[#152238]">Artículo no encontrado</h1>
           <Link to="/blog" className="mt-4 inline-block text-sm font-semibold text-[#E15B32]">

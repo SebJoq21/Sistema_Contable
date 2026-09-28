@@ -6,7 +6,7 @@ import { SUNAT_SYSTEM } from '../../data/content'
 export default function SunatSystemSection() {
   return (
     <section className="bg-white">
-      <div className="mx-auto grid max-w-[1280px] items-center gap-10 px-4 py-16 md:grid-cols-2">
+      <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-6 py-16 md:grid-cols-2">
         <div>
           <SectionLabel>{SUNAT_SYSTEM.label}</SectionLabel>
           <h2 className="mt-3 font-serif text-3xl text-[#152238] md:text-4xl">
@@ -24,7 +24,7 @@ export default function SunatSystemSection() {
             to="/utilitarios-sunat"
             className="mt-6 inline-flex rounded-full bg-[#E15B32] px-6 py-3 text-sm font-semibold text-white hover:bg-[#c94e2a]"
           >
-            {SUNAT_SYSTEM.cta} →
+            {SUNAT_SYSTEM.cta} â†’
           </Link>
         </div>
         <div className="relative">

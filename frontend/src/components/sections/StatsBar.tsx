@@ -11,7 +11,7 @@ const ICONS: Record<string, ReactNode> = {
 export default function StatsBar() {
   return (
     <section className="border-b border-[#E7E9EC] bg-white">
-      <div className="mx-auto grid max-w-[1280px] gap-6 px-4 py-8 md:grid-cols-3">
+      <div className="mx-auto grid max-w-[1200px] gap-6 px-6 py-8 md:grid-cols-3">
         {STATS.map((s) => (
           <div key={s.label} className="flex items-center gap-3">
             {s.value ? (

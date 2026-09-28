@@ -20,6 +20,7 @@
 - No `git commit/push`, no crear `vercel.json`, no cambiar config sin pedir.
 - No instalar dependencias globales. Todo con `npm` dentro de `frontend/`.
 - Lazy-load: no leer todo el repo de golpe; leer `AGENTS.md` → `docs/informe...` → solo los componentes necesarios.
+- Nunca editar archivos con PowerShell (`Set-Content`, `WriteAllLines`, etc.): corrompen el UTF-8 sin BOM (tildes → mojibake). Solo herramientas de edición/escritura.
 
 ## 4. Secuencia estándar
 
