@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom'
-import { CalendarDays } from 'lucide-react'
+import { ArrowRight, CalendarDays } from 'lucide-react'
 import Tag from '../ui/Tag.jsx'
 
 export default function BlogPostCard({ post }) {
   return (
-    <article className="flex flex-col overflow-hidden rounded-2xl border border-[#E7E9EC] bg-white shadow-[0_10px_30px_rgba(21,34,56,0.06)]">
-      <div className="relative">
-        <img src={post.image} alt="" className="h-48 w-full object-cover" loading="lazy" />
+    <article className="group flex flex-col overflow-hidden rounded-2xl border border-[#E7E9EC] bg-white shadow-[0_10px_30px_rgba(21,34,56,0.06)] transition-all duration-300 hover:-translate-y-1 hover:border-[#E15B32] hover:shadow-[0_20px_45px_rgba(225,91,50,0.18)]">
+      <div className="relative overflow-hidden">
+        <img src={post.image} alt="" className="h-48 w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
         {post.watermark && (
           <span className="absolute right-3 top-3 rounded-full bg-white/90 px-3 py-1 font-serif text-[11px] font-bold tracking-wide text-[#152238]">
             ASESORIA
@@ -31,9 +31,9 @@ export default function BlogPostCard({ post }) {
         </p>
         <Link
           to={`/blog/${post.slug}`}
-          className="mt-4 text-sm font-semibold text-[#E15B32] hover:text-[#c94e2a]"
+          className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#E15B32] hover:text-[#c94e2a]"
         >
-          Leer artículo →
+          Leer artículo <ArrowRight size={16} />
         </Link>
       </div>
     </article>

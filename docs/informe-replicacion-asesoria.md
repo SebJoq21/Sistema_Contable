@@ -277,6 +277,7 @@ src/components/
 ├── ui/Tag.jsx            # pill durazno/naranja opcional
 └── blog/BlogPostCard.jsx # imagen + watermark + fecha + tag + título + extracto + link
 ```
+Detalle `/blog/:slug` implementado para `sunat-amplia-plazo-sire-2027` (2026-09-27): body tipado en `blogPosts.js` + `ARTICLE_GENERIC_CTA` + componentes `ArticleHero/Intro/BodyRenderer/Cta/GenericCta`. Posts sin `body` muestran hero + extracto + CTA genérico.
 
 ### 10.8 Pendiente
 - Imágenes reales de los 4 artículos, detalle `/blog/:slug`, confirmar si hay más de 4 o paginación.
@@ -306,7 +307,7 @@ src/components/
 
 ## 12. Contenido pendiente de confirmar
 
-Las 6 páginas documentadas. Falta: detalle Blog, logo HD, fotos reales, manual PDF real, mensaje WhatsApp de "Solicitar instalación".
+Las 6 páginas + detalle de los 4 artículos documentados e implementados. Falta: logo HD, fotos reales, manual PDF real, mensaje WhatsApp de "Solicitar instalación".
 
 ## 13. Recomendación de siguiente paso
 
