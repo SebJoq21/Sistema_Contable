@@ -493,6 +493,20 @@ export const CONTACT_FORM: {
   submit: 'Enviar consulta',
 }
 
+export const CONTACT_FORM_ERRORS: {
+  name: string
+  email: string
+  phone: string
+  service: string
+  message: string
+} = {
+  name: 'Ingresa tu nombre completo (solo letras).',
+  email: 'Ingresa un correo válido (ej. nombre@empresa.com).',
+  phone: 'Ingresa un celular válido de 9 dígitos.',
+  service: 'Selecciona un servicio.',
+  message: 'Cuéntanos un poco más (mínimo 10 caracteres).',
+}
+
 export const CONTACT_SIDEBAR: {
   title: string
   description: string

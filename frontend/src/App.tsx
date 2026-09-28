@@ -11,6 +11,7 @@ import About from './pages/About'
 import Blog from './pages/Blog'
 import BlogPost from './pages/BlogPost'
 import Contact from './pages/Contact'
+import Legal from './pages/Legal'
 
 function App() {
   return (
@@ -27,6 +28,7 @@ function App() {
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/contacto" element={<Contact />} />
+          <Route path="/legal/:slug" element={<Legal />} />
         </Routes>
       </main>
       <Footer />

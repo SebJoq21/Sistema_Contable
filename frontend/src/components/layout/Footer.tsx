@@ -63,7 +63,15 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-[1200px] flex-col justify-between gap-2 px-6 py-4 text-xs md:flex-row">
           <span>© 2026 ASESORIA. Todos los derechos reservados.</span>
-          <span>Contable, Tributaria, Laboral e Integrados</span>
+          <span className="flex flex-wrap gap-x-4 gap-y-1">
+            <Link to="/legal/terminos-y-condiciones" className="transition-colors hover:text-[#E15B32]">
+              Términos y condiciones
+            </Link>
+            <Link to="/legal/politica-de-privacidad" className="transition-colors hover:text-[#E15B32]">
+              Política de privacidad
+            </Link>
+            <span>Contable, Tributaria, Laboral e Integrados</span>
+          </span>
         </div>
       </div>
     </footer>
