@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Clock, MapPin, MessageCircle } from 'lucide-react'
-import { FOOTER, NAV_LINKS, PHONE, WHATSAPP_URL } from '../../data/content'
+import { FOOTER, FOOTER_SERVICES, NAV_LINKS, PHONE, WHATSAPP_URL } from '../../data/content'
 import Logo from '../ui/Logo'
 import SocialLinks from '../ui/SocialLinks'
 
@@ -19,7 +19,7 @@ export default function Footer() {
           <ul className="space-y-2 text-sm">
             {NAV_LINKS.map((l) => (
               <li key={l.to}>
-                <Link to={l.to} className="hover:text-white">{l.label}</Link>
+                <Link to={l.to} className="transition-colors hover:text-[#E15B32]">{l.label}</Link>
               </li>
             ))}
           </ul>
@@ -27,27 +27,28 @@ export default function Footer() {
         <div>
           <h4 className="mb-4 font-semibold text-white">Servicios</h4>
           <ul className="space-y-2 text-sm">
-            <li>Asesoría Contable</li>
-            <li>Asesoría Tributaria</li>
-            <li>Asesoría Laboral</li>
-            <li>Sistema de Utilitarios SUNAT</li>
+            {FOOTER_SERVICES.map((s) => (
+              <li key={s.label}>
+                <Link to={s.to} className="transition-colors hover:text-[#E15B32]">{s.label}</Link>
+              </li>
+            ))}
           </ul>
         </div>
         <div>
           <h4 className="mb-4 font-semibold text-white">Contacto</h4>
           <ul className="space-y-3 text-sm">
             <li className="flex items-center gap-2">
-              <MessageCircle size={16} className="text-[#25D366]" /> WhatsApp {PHONE}
+              <MessageCircle size={16} className="text-[#E15B32]" /> WhatsApp {PHONE}
             </li>
             <li className="flex items-center gap-2">
-              <MapPin size={16} /> Perú — atención a nivel nacional
+              <MapPin size={16} className="text-[#E15B32]" /> Perú — atención a nivel nacional
             </li>
             <li className="flex items-center gap-2">
-              <Clock size={16} /> Respuesta en menos de 24 horas
+              <Clock size={16} className="text-[#E15B32]" /> Respuesta en menos de 24 horas
             </li>
           </ul>
           <div className="mt-4">
-            <SocialLinks variant="outline" />
+            <SocialLinks variant="solid" />
           </div>
           <a
             href={WHATSAPP_URL}

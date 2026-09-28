@@ -440,15 +440,12 @@ export const BLOG_CTA: TitleDescription = {
     'Los artículos orientan, pero cada empresa es distinta. Escríbenos y revisamos tu caso puntual.',
 }
 
-// Página /contacto (§11 del informe). Foto stock temporal.
-export const CONTACT_HERO: HeroCopy & { image: string } = {
+// Página /contacto (§11 del informe).
+export const CONTACT_HERO: HeroCopy = {
   label: 'CONTACTO',
   title: 'Solicita tu asesoría',
   description:
     'Completa el formulario y te respondemos en menos de 24 horas. Si prefieres, escríbenos directamente por WhatsApp.',
-  // TODO: reemplazar por foto real de escritorio del sitio original
-  image:
-    'https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=800&q=60',
 }
 
 export const CONTACT_FORM: {
@@ -522,3 +519,10 @@ export const FOOTER: { description: string } = {
   description:
     'Estudio de asesoría empresarial en el Perú. Acompañamos a empresas y contadores en el cumplimiento contable, tributario y laboral, y en la automatización de sus procesos con el Sistema de Utilitarios SUNAT.',
 }
+
+export const FOOTER_SERVICES: NavLinkItem[] = [
+  { label: 'Asesoría Contable', to: '/servicios' },
+  { label: 'Asesoría Tributaria', to: '/servicios' },
+  { label: 'Asesoría Laboral', to: '/servicios' },
+  { label: 'Sistema de Utilitarios SUNAT', to: '/utilitarios-sunat' },
+]
