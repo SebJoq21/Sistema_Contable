@@ -5,17 +5,18 @@ import SunatSystemSection from '../components/sections/SunatSystemSection'
 import WhyChooseUsSection from '../components/sections/WhyChooseUsSection'
 import ProcessSection from '../components/sections/ProcessSection'
 import FinalCtaSection from '../components/sections/FinalCtaSection'
+import Reveal from '../components/ui/Reveal'
 
 export default function Home() {
   return (
     <>
-      <Hero />
-      <StatsBar />
-      <ServicesSection />
-      <SunatSystemSection />
-      <WhyChooseUsSection />
-      <ProcessSection />
-      <FinalCtaSection />
+      <Reveal><Hero /></Reveal>
+      <Reveal><StatsBar /></Reveal>
+      <Reveal><ServicesSection /></Reveal>
+      <Reveal><SunatSystemSection /></Reveal>
+      <Reveal><WhyChooseUsSection /></Reveal>
+      <Reveal><ProcessSection /></Reveal>
+      <Reveal><FinalCtaSection /></Reveal>
     </>
   )
 }

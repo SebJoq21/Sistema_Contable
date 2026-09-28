@@ -5,6 +5,7 @@ import ArticleIntro from '../components/blog/ArticleIntro'
 import ArticleBodyRenderer from '../components/blog/ArticleBodyRenderer'
 import ArticleCta from '../components/blog/ArticleCta'
 import ArticleGenericCta from '../components/blog/ArticleGenericCta'
+import Reveal from '../components/ui/Reveal'
 import { blogPosts } from '../data/blogPosts'
 
 export default function BlogPost() {
@@ -27,23 +28,27 @@ export default function BlogPost() {
 
   return (
     <>
-      <ArticleHero title={post.title} dateDisplay={post.dateDisplay} tag={post.tag} />
+      <Reveal><ArticleHero title={post.title} dateDisplay={post.dateDisplay} tag={post.tag} /></Reveal>
       <section className="bg-white">
         <div className="mx-auto max-w-[760px] px-4 py-12 md:py-16">
-          <ArticleIntro>{post.excerpt}</ArticleIntro>
-          <div className="mt-8">
-            {post.body?.length ? (
-              <ArticleBodyRenderer body={post.body} image={post.image} imageAlt={post.title} />
-            ) : (
-              <p className="leading-relaxed text-[#5B6B7D]">
-                Contenido del artículo en preparación. Vuelve pronto para leerlo completo.
-              </p>
-            )}
-          </div>
-          <div className="mt-10 space-y-6">
-            {post.cta && <ArticleCta cta={post.cta} />}
-            <ArticleGenericCta />
-          </div>
+          <Reveal><ArticleIntro>{post.excerpt}</ArticleIntro></Reveal>
+          <Reveal>
+            <div className="mt-8">
+              {post.body?.length ? (
+                <ArticleBodyRenderer body={post.body} image={post.image} imageAlt={post.title} />
+              ) : (
+                <p className="leading-relaxed text-[#5B6B7D]">
+                  Contenido del artículo en preparación. Vuelve pronto para leerlo completo.
+                </p>
+              )}
+            </div>
+          </Reveal>
+          <Reveal>
+            <div className="mt-10 space-y-6">
+              {post.cta && <ArticleCta cta={post.cta} />}
+              <ArticleGenericCta />
+            </div>
+          </Reveal>
         </div>
       </section>
     </>

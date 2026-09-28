@@ -1,4 +1,5 @@
 import { Routes, Route } from 'react-router-dom'
+import { MotionConfig } from 'framer-motion'
 import Header from './components/layout/Header'
 import Footer from './components/layout/Footer'
 import ScrollToTop from './components/layout/ScrollToTop'
@@ -14,6 +15,7 @@ import Contact from './pages/Contact'
 function App() {
   return (
     <div className="min-h-screen bg-white font-sans text-slate-600">
+      <MotionConfig reducedMotion="user">
       <ScrollToTop />
       <Header />
       <main>
@@ -29,6 +31,7 @@ function App() {
       </main>
       <Footer />
       <WhatsAppFloatButton />
+      </MotionConfig>
     </div>
   )
 }
