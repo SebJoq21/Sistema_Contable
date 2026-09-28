@@ -1,0 +1,34 @@
+import { Routes, Route } from 'react-router-dom'
+import Header from './components/layout/Header'
+import Footer from './components/layout/Footer'
+import WhatsAppFloatButton from './components/layout/WhatsAppFloatButton'
+import Home from './pages/Home'
+import Services from './pages/Services'
+import UtilitariosSunat from './pages/UtilitariosSunat'
+import About from './pages/About'
+import Blog from './pages/Blog'
+import BlogPost from './pages/BlogPost'
+import Contact from './pages/Contact'
+
+function App() {
+  return (
+    <div className="min-h-screen bg-white font-sans text-slate-600">
+      <Header />
+      <main>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/servicios" element={<Services />} />
+          <Route path="/utilitarios-sunat" element={<UtilitariosSunat />} />
+          <Route path="/nosotros" element={<About />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:slug" element={<BlogPost />} />
+          <Route path="/contacto" element={<Contact />} />
+        </Routes>
+      </main>
+      <Footer />
+      <WhatsAppFloatButton />
+    </div>
+  )
+}
+
+export default App

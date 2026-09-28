@@ -26,7 +26,7 @@ Si `frontend/` está vacío, inicializar con Vite React. Si ya tiene código, re
 
 ## 3. Stack y rutas
 
-- **Framework:** React 18 + Vite. **Routing:** `react-router-dom` con rutas `/`, `/servicios`, `/utilitarios-sunat`, `/nosotros`, `/blog`, `/contacto`.
+- **Framework:** React 19 + Vite + TypeScript estricto (`.tsx`/`.ts`, `tsc -b` en el build). **Routing:** `react-router-dom` con rutas `/`, `/servicios`, `/utilitarios-sunat`, `/nosotros`, `/blog`, `/contacto` (+ `/blog/:slug`).
 - **Estilos:** Tailwind CSS. **Iconos:** `lucide-react`. **Fuentes:** `Playfair Display` (H1/H2 serif) + `Inter` (cuerpo/nav/botones) vía Google Fonts.
 - **SEO Home:** title `ASESORIA | Asesoría contable, tributaria y laboral en Perú`, meta description y OG según `docs/informe-replicacion-asesoria.md` §1. Mantener en `index.html`.
 
