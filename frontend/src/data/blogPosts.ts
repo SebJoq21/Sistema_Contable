@@ -26,7 +26,6 @@ export interface BlogPost {
   title: string
   excerpt: string
   image: string
-  watermark: boolean
   body?: ArticleBlock[]
   cta?: ArticleCta
 }
@@ -41,7 +40,7 @@ export const blogPosts: BlogPost[] = [
       'La Resolución 000041-2026-SUNAT/700000 amplía la facultad discrecional de SUNAT y da plazo hasta el 28 de febrero de 2027 para regularizar el Registro de Ventas y el Registro de Compras electrónicos en el SIRE. Te lo explicamos en simple.',
     image:
       'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=60',
-    watermark: false,
+
     body: [
       {
         type: 'paragraph',
@@ -127,7 +126,7 @@ export const blogPosts: BlogPost[] = [
       'Registrar tarde a un trabajador, calcular mal un beneficio o no entregar boletas son las causas más comunes de sanción. Repasamos los errores que más vemos y cómo corregirlos antes de una inspección.',
     image:
       'https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=60',
-    watermark: true,
+
     // Sin campo cta: este artículo sale directo al CTA genérico de cierre.
     body: [
       {
@@ -197,7 +196,7 @@ export const blogPosts: BlogPost[] = [
       'El Registro de Ventas e Ingresos y el Registro de Compras Electrónico reemplazan a la forma tradicional de llevar los libros. Revisamos qué implica el cambio y los pasos concretos para llegar preparado.',
     image:
       'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=60',
-    watermark: true,
+
     // Sin campo cta: sale directo al CTA genérico de cierre.
     body: [
       {
@@ -272,7 +271,7 @@ export const blogPosts: BlogPost[] = [
       'Cada año SUNAT publica el cronograma de vencimientos según el último dígito del RUC. Te explicamos cómo leerlo, qué obligaciones incluye y cómo organizar tu calendario interno para no pagar multas por olvidos.',
     image:
       'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=60',
-    watermark: true,
+
     // Sin campo cta: sale directo al CTA genérico de cierre.
     body: [
       {
