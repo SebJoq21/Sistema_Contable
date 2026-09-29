@@ -199,6 +199,49 @@ export const FINAL_CTA: TitleDescription = {
     'Cuéntanos en qué necesitas apoyo y te respondemos con una propuesta clara en menos de 24 horas. El diagnóstico inicial no tiene costo.',
 }
 
+export interface FaqItem {
+  question: string
+  answer: string
+}
+
+export const FAQ_ITEMS: FaqItem[] = [
+  {
+    question: '¿El diagnóstico inicial tiene costo?',
+    answer:
+      'No. Revisamos tu situación contable, tributaria y laboral, identificamos riesgos y te decimos con claridad en qué estás al día y en qué no, sin costo ni compromiso.',
+  },
+  {
+    question: '¿Atienden fuera de Lima?',
+    answer:
+      'Sí. Atendemos a empresas de todas las regiones del Perú de forma remota, con reuniones virtuales y documentación digital, y respondemos en menos de 24 horas.',
+  },
+  {
+    question: '¿Cómo se calculan sus honorarios?',
+    answer:
+      'Con una propuesta a medida: definimos el alcance, los entregables y un honorario proporcional al tamaño y movimiento real de tu empresa.',
+  },
+  {
+    question: '¿Qué es el Sistema de Utilitarios SUNAT?',
+    answer:
+      'Es nuestro software propio multiempresa para Windows: consulta SIRE RVIE/RCE, descarga PDF, XML y CDR, declaraciones 621, liquidación proyectada, Buzón SOL, recibos por honorarios y detracciones. El módulo de Envío SIRE está en construcción final.',
+  },
+  {
+    question: '¿Llevan planillas y PLAME?',
+    answer:
+      'Sí. Elaboramos planillas, calculamos beneficios sociales, gestionamos contratos, altas y bajas en T-Registro, presentamos el PLAME y te orientamos ante fiscalizaciones de SUNAFIL.',
+  },
+  {
+    question: '¿Qué necesito para empezar?',
+    answer:
+      'Para la asesoría, solo una conversación inicial. Para el Sistema de Utilitarios SUNAT necesitas Windows 10 u 11, conexión a internet y, por cada empresa, su RUC, usuario y Clave SOL.',
+  },
+  {
+    question: '¿Puedo cambiarme si ya tengo contador?',
+    answer:
+      'Sí. Hacemos un diagnóstico de tu estado actual y una puesta al día ordenada: regularizamos lo pendiente y dejamos tus libros y sistemas listos, sin perder continuidad.',
+  },
+]
+
 // Página /servicios (§7 del informe). Imágenes stock temporales.
 export const SERVICES_HERO: HeroCopy & { image: string } = {
   label: 'SERVICIOS',
