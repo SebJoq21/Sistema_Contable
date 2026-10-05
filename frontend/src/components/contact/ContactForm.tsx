@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import type { ChangeEvent, FormEvent } from 'react'
+import { Link } from 'react-router-dom'
 import { Send } from 'lucide-react'
 import FormInput from '../ui/FormInput'
 import FormSelect from '../ui/FormSelect'
@@ -8,7 +9,7 @@ import Checkbox from '../ui/Checkbox'
 import { CONTACT_FORM, CONTACT_FORM_ERRORS } from '../../data/content'
 import { buildWhatsAppUrl } from '../../utils/whatsapp'
 
-type FormErrors = Partial<Record<'name' | 'email' | 'phone' | 'service' | 'message', string>>
+type FormErrors = Partial<Record<'name' | 'email' | 'phone' | 'service' | 'message' | 'consent', string>>
 
 const NAME_RE = /^[A-Za-zÁÉÍÓÚáéíóúÑñÜü'\- ]+$/
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -64,6 +65,10 @@ export default function ContactForm() {
 
     if (getString(data, 'message').length < 10) {
       next.message = CONTACT_FORM_ERRORS.message
+    }
+
+    if (!consent) {
+      next.consent = CONTACT_FORM_ERRORS.consent
     }
 
     if (Object.keys(next).length > 0) {
@@ -145,8 +150,21 @@ export default function ContactForm() {
           required
           error={errors.message}
         />
-        <Checkbox checked={consent} onChange={(e) => setConsent(e.target.checked)}>
-          {CONTACT_FORM.consent}
+        <Checkbox
+          name="consent"
+          checked={consent}
+          onChange={(e) => setConsent(e.target.checked)}
+          error={errors.consent}
+        >
+          {CONTACT_FORM.consent.prefix}{' '}
+          <Link to="/legal/terminos-y-condiciones" className="font-semibold text-brick hover:text-brick-dark">
+            {CONTACT_FORM.consent.terms}
+          </Link>{' '}
+          {CONTACT_FORM.consent.middle}{' '}
+          <Link to="/legal/politica-de-privacidad" className="font-semibold text-brick hover:text-brick-dark">
+            {CONTACT_FORM.consent.privacy}
+          </Link>
+          .
         </Checkbox>
         <button
           type="submit"

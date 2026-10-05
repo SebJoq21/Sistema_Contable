@@ -507,7 +507,12 @@ export const CONTACT_FORM: {
     message: FormField
   }
   serviceOptions: string[]
-  consent: string
+  consent: {
+    prefix: string
+    terms: string
+    middle: string
+    privacy: string
+  }
   submit: string
 } = {
   title: 'Cuéntanos qué necesitas',
@@ -532,7 +537,12 @@ export const CONTACT_FORM: {
     'Sistema de Utilitarios SUNAT',
     'Consulta General',
   ],
-  consent: 'Autorizo que me contacten por WhatsApp o mensaje de texto.',
+  consent: {
+    prefix: 'He leído y acepto los',
+    terms: 'términos y condiciones',
+    middle: 'y la',
+    privacy: 'política de privacidad',
+  },
   submit: 'Enviar consulta',
 }
 
@@ -542,12 +552,14 @@ export const CONTACT_FORM_ERRORS: {
   phone: string
   service: string
   message: string
+  consent: string
 } = {
   name: 'Ingresa tu nombre completo (solo letras).',
   email: 'Ingresa un correo válido (ej. nombre@empresa.com).',
   phone: 'Ingresa un celular válido de 9 dígitos.',
   service: 'Selecciona un servicio.',
   message: 'Cuéntanos un poco más (mínimo 10 caracteres).',
+  consent: 'Debes aceptar los términos y la política para enviar tu consulta.',
 }
 
 export const CONTACT_SIDEBAR: {
